@@ -73,5 +73,95 @@
   "full_name": "meta/astryx",
   "date": "2026-11-29",
   "area": "devtools"
+ },
+ {
+  "full_name": "HKUDS/CLI-Anything",
+  "date": "2026-11-29",
+  "area": "ai",
+  "stars": 67892
+ },
+ {
+  "full_name": "cursor/plugins",
+  "date": "2026-11-29",
+  "area": "ai",
+  "stars": 20279
+ },
+ {
+  "full_name": "ag-ui-protocol/ag-ui",
+  "date": "2026-11-29",
+  "area": "ai",
+  "stars": 22125
+ },
+ {
+  "full_name": "sous-labs/songe",
+  "date": "2026-11-29",
+  "area": "ai",
+  "stars": 1031
+ },
+ {
+  "full_name": "jingyaogong/minimind",
+  "date": "2026-11-29",
+  "area": "ai",
+  "stars": 72796
+ },
+ {
+  "full_name": "vulnix0x4/a-better-antivirus",
+  "date": "2026-11-29",
+  "area": "security",
+  "stars": 313
+ },
+ {
+  "full_name": "RobustaStudio/semsec",
+  "date": "2026-11-29",
+  "area": "security",
+  "stars": 169
+ },
+ {
+  "full_name": "CybeDefend/cybedefend",
+  "date": "2026-11-29",
+  "area": "security",
+  "stars": 164
+ },
+ {
+  "full_name": "BenTheCyberOne/Copperhound",
+  "date": "2026-11-29",
+  "area": "security",
+  "stars": 70
+ },
+ {
+  "full_name": "ybblab/Jiumi",
+  "date": "2026-11-29",
+  "area": "security",
+  "stars": 1853
+ },
+ {
+  "full_name": "cathrynlavery/diagram-design",
+  "date": "2026-11-29",
+  "area": "devtools",
+  "stars": 75235
+ },
+ {
+  "full_name": "kajisho5/ffmpeg-skill",
+  "date": "2026-11-29",
+  "area": "devtools",
+  "stars": 12493
+ },
+ {
+  "full_name": "EL4CTEO/shrink-anything",
+  "date": "2026-11-29",
+  "area": "devtools",
+  "stars": 433
+ },
+ {
+  "full_name": "Tracer-Cloud/opensre",
+  "date": "2026-11-29",
+  "area": "devtools",
+  "stars": 16562
+ },
+ {
+  "full_name": "ChromeDevTools/chrome-devtools-mcp",
+  "date": "2026-11-29",
+  "area": "devtools",
+  "stars": 59780
  }
 ]
