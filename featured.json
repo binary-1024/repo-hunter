@@ -1,0 +1,77 @@
+[
+ {
+  "full_name": "n8n-io/nod",
+  "date": "2026-11-29",
+  "area": "ai"
+ },
+ {
+  "full_name": "alesha-pro/llm.asm",
+  "date": "2026-11-29",
+  "area": "ai"
+ },
+ {
+  "full_name": "google-labs-code/stitch-skills",
+  "date": "2026-11-29",
+  "area": "ai"
+ },
+ {
+  "full_name": "backnotprop/plannotator",
+  "date": "2026-11-29",
+  "area": "ai"
+ },
+ {
+  "full_name": "mvanhorn/last30days-skill",
+  "date": "2026-11-29",
+  "area": "ai"
+ },
+ {
+  "full_name": "elementalsouls/Claude-BugHunter",
+  "date": "2026-11-29",
+  "area": "security"
+ },
+ {
+  "full_name": "BaaRai/ARTEX",
+  "date": "2026-11-29",
+  "area": "security"
+ },
+ {
+  "full_name": "gary23w/f-ck_data_brokers",
+  "date": "2026-11-29",
+  "area": "security"
+ },
+ {
+  "full_name": "ThreatDefence/agentic-attack-detections",
+  "date": "2026-11-29",
+  "area": "security"
+ },
+ {
+  "full_name": "erkamyaman/safe-anything",
+  "date": "2026-11-29",
+  "area": "security"
+ },
+ {
+  "full_name": "GoogleChrome/modern-web-guidance-src",
+  "date": "2026-11-29",
+  "area": "devtools"
+ },
+ {
+  "full_name": "alibaba/open-code-review",
+  "date": "2026-11-29",
+  "area": "devtools"
+ },
+ {
+  "full_name": "EL4CTEO/fast-anything",
+  "date": "2026-11-29",
+  "area": "devtools"
+ },
+ {
+  "full_name": "mjmirza/app-store-compliance",
+  "date": "2026-11-29",
+  "area": "devtools"
+ },
+ {
+  "full_name": "meta/astryx",
+  "date": "2026-11-29",
+  "area": "devtools"
+ }
+]
