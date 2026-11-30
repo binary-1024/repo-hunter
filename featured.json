@@ -163,5 +163,89 @@
   "date": "2026-11-29",
   "area": "devtools",
   "stars": 59780
+ },
+ {
+  "full_name": "nexu-io/opengame",
+  "date": "2026-11-30",
+  "area": "ai",
+  "stars": 3993
+ },
+ {
+  "full_name": "JimLiu/open-artifact",
+  "date": "2026-11-30",
+  "area": "ai",
+  "stars": 831
+ },
+ {
+  "full_name": "CodeGeek04/agent-desktop-fleet",
+  "date": "2026-11-30",
+  "area": "ai",
+  "stars": 219
+ },
+ {
+  "full_name": "zhouxiaoka/autoclip",
+  "date": "2026-11-30",
+  "area": "ai",
+  "stars": 19181
+ },
+ {
+  "full_name": "DeadInternetStudios/100x-engineer-skill",
+  "date": "2026-11-30",
+  "area": "ai",
+  "stars": 2674
+ },
+ {
+  "full_name": "Root0ne/gguf-radar",
+  "date": "2026-11-30",
+  "area": "security",
+  "stars": 478
+ },
+ {
+  "full_name": "alibaba/open-guardrail",
+  "date": "2026-11-30",
+  "area": "security",
+  "stars": 88
+ },
+ {
+  "full_name": "onlyreadai/onlyread",
+  "date": "2026-11-30",
+  "area": "security",
+  "stars": 106
+ },
+ {
+  "full_name": "njuj/unmask",
+  "date": "2026-11-30",
+  "area": "security",
+  "stars": 122
+ },
+ {
+  "full_name": "tracebit-com/turingpot",
+  "date": "2026-11-30",
+  "area": "security",
+  "stars": 55
+ },
+ {
+  "full_name": "itsthecsguy/ratchet",
+  "date": "2026-11-30",
+  "area": "devtools",
+  "stars": 155
+ },
+ {
+  "full_name": "koorchik/swarmy",
+  "date": "2026-11-30",
+  "area": "devtools",
+  "stars": 102
+ },
+ {
+  "full_name": "clipy-recorder/clipy",
+  "date": "2026-11-30",
+  "area": "devtools",
+  "stars": 1627
+ },
+ {
+  "full_name": "AlexSergey/fresher",
+  "date": "2026-11-30",
+  "area": "devtools",
+  "stars": 482
  }
 ]
