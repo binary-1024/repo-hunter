@@ -247,5 +247,89 @@
   "date": "2026-11-30",
   "area": "devtools",
   "stars": 482
+ },
+ {
+  "full_name": "enwove/flyx",
+  "date": "2026-12-01",
+  "area": "ai",
+  "stars": 211
+ },
+ {
+  "full_name": "sherwinvishesh/clara",
+  "date": "2026-12-01",
+  "area": "ai",
+  "stars": 396
+ },
+ {
+  "full_name": "erkamyaman/rea-games",
+  "date": "2026-12-01",
+  "area": "ai",
+  "stars": 617
+ },
+ {
+  "full_name": "langchain-samples/Persistent-Agent",
+  "date": "2026-12-01",
+  "area": "ai",
+  "stars": 195
+ },
+ {
+  "full_name": "agivanttechnologies/SlopSquatShield",
+  "date": "2026-12-01",
+  "area": "security",
+  "stars": 84
+ },
+ {
+  "full_name": "pktq/lasik",
+  "date": "2026-12-01",
+  "area": "security",
+  "stars": 164
+ },
+ {
+  "full_name": "MotherSphere/NIKKE-Launcher-Check",
+  "date": "2026-12-01",
+  "area": "security",
+  "stars": 119
+ },
+ {
+  "full_name": "agenticslabs-xyz/lurensic",
+  "date": "2026-12-01",
+  "area": "security",
+  "stars": 49
+ },
+ {
+  "full_name": "baseguard/hangar",
+  "date": "2026-12-01",
+  "area": "security",
+  "stars": 114
+ },
+ {
+  "full_name": "QuixiAI/nvdriver",
+  "date": "2026-12-01",
+  "area": "devtools",
+  "stars": 2808
+ },
+ {
+  "full_name": "dwisiswant0/git-coworktree",
+  "date": "2026-12-01",
+  "area": "devtools",
+  "stars": 118
+ },
+ {
+  "full_name": "beautifulrem/tdl-next",
+  "date": "2026-12-01",
+  "area": "devtools",
+  "stars": 1416
+ },
+ {
+  "full_name": "KIvanow/sessionly",
+  "date": "2026-12-01",
+  "area": "devtools",
+  "stars": 189
+ },
+ {
+  "full_name": "XiaoYouChR/Ghost-Downloader-3",
+  "date": "2026-12-01",
+  "area": "devtools",
+  "stars": 22470
  }
 ]
