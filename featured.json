@@ -331,5 +331,89 @@
   "date": "2026-12-01",
   "area": "devtools",
   "stars": 22470
+ },
+ {
+  "full_name": "TIGER-AI-Lab/WebsiteBench",
+  "date": "2026-12-02",
+  "area": "ai",
+  "stars": 898
+ },
+ {
+  "full_name": "dualverse-ai/pocketrl",
+  "date": "2026-12-02",
+  "area": "ai",
+  "stars": 104
+ },
+ {
+  "full_name": "narmi924/slipwing",
+  "date": "2026-12-02",
+  "area": "ai",
+  "stars": 106
+ },
+ {
+  "full_name": "5m0k3/cache-maxxing",
+  "date": "2026-12-02",
+  "area": "ai",
+  "stars": 99
+ },
+ {
+  "full_name": "capture0x/redwitness",
+  "date": "2026-12-02",
+  "area": "security",
+  "stars": 80
+ },
+ {
+  "full_name": "ParityLock/VoidBox",
+  "date": "2026-12-02",
+  "area": "security",
+  "stars": 48
+ },
+ {
+  "full_name": "tiwe0/runidbg",
+  "date": "2026-12-02",
+  "area": "security",
+  "stars": 117
+ },
+ {
+  "full_name": "Huai-Tian/sealing-wax",
+  "date": "2026-12-02",
+  "area": "security",
+  "stars": 96
+ },
+ {
+  "full_name": "Chen-Yu-Qing2005/tuomin",
+  "date": "2026-12-02",
+  "area": "security",
+  "stars": 128
+ },
+ {
+  "full_name": "astral-sh/ty",
+  "date": "2026-12-02",
+  "area": "devtools",
+  "stars": 20370
+ },
+ {
+  "full_name": "Spilveru/mergeon",
+  "date": "2026-12-02",
+  "area": "devtools",
+  "stars": 71
+ },
+ {
+  "full_name": "usejog/joggernaut",
+  "date": "2026-12-02",
+  "area": "devtools",
+  "stars": 74
+ },
+ {
+  "full_name": "globalmpc/vibe-breakpoint",
+  "date": "2026-12-02",
+  "area": "devtools",
+  "stars": 61
+ },
+ {
+  "full_name": "Licoy/huncrow",
+  "date": "2026-12-02",
+  "area": "devtools",
+  "stars": 96
  }
 ]

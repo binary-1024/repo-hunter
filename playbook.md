@@ -20,13 +20,14 @@
 ## Sources
 | source | tier | last useful | notes |
 |---|---|---|---|
-| github.com/trending (daily, weekly) | core | 2026-12-01 | official deltas; 12-01 mostly already-featured repos (gave Ghost-Downloader-3 delta) |
-| GitHub search created:>7d sorted by stars, per topic (llm, agent, mcp, ai-agents, claude-code, security, pentest, privacy, cli, devtools) | core | 2026-12-01 | 12-01: clara, rea-games, flyx, Persistent-Agent, SlopSquatShield, tdl-next |
-| GitHub search topics malware-analysis / ai-security / supply-chain-security / threat-detection (created:>30d) | trial | 2026-12-01 | 11-30: 4 picks; 12-01: lasik, NIKKE-Launcher-Check, lurensic, hangar |
-| Hacker News front page / Show HN | core | 2026-12-01 | llm.asm, fast-anything, data brokers; 12-01 nvdriver (905 pts) |
-| X searches for github.com links in focus areas | watch | 2026-11-29 | 12-01: 3 calls, url:github.com OR-batched, ~0 usable repo links (t.co not expanded); keep 3-call cap |
+| github.com/trending (daily, weekly) | core | 2026-12-01 | official deltas; 12-01 and 12-02 saturated with already-featured repos (12-02: 0 picks); parse via '## owner / repo' blocks |
+| GitHub search created:>7d sorted by stars, per topic (llm, agent, mcp, ai-agents, claude-code, security, pentest, privacy, cli, devtools) | core | 2026-12-02 | 12-02: WebsiteBench, pocketrl, slipwing, cache-maxxing, redwitness, sealing-wax, tuomin, mergeon, joggernaut, vibe-breakpoint, huncrow |
+| GitHub search topics malware-analysis / ai-security / supply-chain-security / threat-detection (created:>30d) | watch | 2026-12-02 | promoted to watch 12-02 (3 consecutive productive runs); 12-02: VoidBox | 11-30: 4 picks; 12-01: lasik, NIKKE-Launcher-Check, lurensic, hangar |
+| Hacker News front page / Show HN | core | 2026-12-02 | 12-02 ty 1.0 (641 pts);  llm.asm, fast-anything, data brokers; 12-01 nvdriver (905 pts) |
+| X searches for github.com links in focus areas | watch | 2026-11-29 | 12-02: skipped (0 calls, save shared quota); 12-01: 3 calls, url:github.com OR-batched, ~0 usable repo links (t.co not expanded); keep 3-call cap |
 | github.com/trending/<language> pages | trial | - | webFetch returns empty stub; use main daily/weekly pages instead |
-| GitHub search topic:local-first / topic:developer-tools -language:HTML (created:>14d) | trial | 2026-12-01 | added 12-01; developer-tools gave git-coworktree, sessionly seen via privacy |
+| GitHub search topic:local-first / topic:developer-tools -language:HTML (created:>14d) | trial | 2026-12-02 | added 12-01; developer-tools gave git-coworktree; 12-02 mergeon/huncrow/joggernaut |
+| GitHub search topic:reverse-engineering / agent-skills / terminal (trial, added 12-02) | trial | 2026-12-02 | reverse-engineering gave runidbg (but game-recomp noise); agent-skills mostly skill marketing; terminal = 100% lure |
 
 ## Queries
 | query | last yield |
@@ -44,12 +45,16 @@
 | topic:local-first created:>(now-16d) stars:>80 | 2026-12-01: 0 new (pop-agent candidate) |
 | topic:supply-chain-security created:>(now-30d) stars:>25 | 2026-12-01: 0 (only gguf-radar, signet) |
 | topic:osint created:>(now-20d) | 2026-11-30: 0 (lure farm) |
+| topic:reverse-engineering created:>(now-30d) stars:>40 | 2026-12-02: 1 (runidbg); heavy game recomp/decompile noise |
+| topic:agent-skills created:>(now-10d) stars:>100 | 2026-12-02: 0 picks (design/marketing skills) |
+| topic:terminal created:>(now-14d) stars:>80 -language:HTML | 2026-12-02: 0, all '<app> Pro for Windows 10/11' lures; drop next run |
 
 ## Selection rules
 - New or fast-rising, real working code, clear use case; skip awesome-lists and stubs unless exceptional.
 - Skip suspected star-farmed / lure repos: brand-new accounts, language HTML, ~200 stars within days, names like spoofer/bypass/cheat/"runtime"/"hardening tool" downloads. Skip AI jailbreak kits.
 - Lure-farm pattern (2026-11-30): batches of "Free <Windows app>" / "<model> Standalone Windows CUDA FP8 portable" / "OSINT for Windows" repos from random-word accounts created the same day with 100-2000 stars; skip whole batch. Broad created:>7d stars:>500 search is now dominated by these.
 - More lure batches (2026-12-01): "<crypto> Sniper/MEV/Arbitrage Bot CLI x64" (topic:cli), "<model/app> Fp8 / Windows / Portable" (topic:llm, created same day), "Free Windows <game> modding/tools" (topic:developer-tools). Skip on sight.
+- More lure batches (2026-12-02): '<commercial app> Pro for Windows 10/11' in Rust (Fig/Kitty/Tabby terminal, VPN, NI instruments) from random accounts, ~300 stars each; '<Cisco/OpenAI launch …>' news-title repos with null language. Skip on sight.
 - Repos created >1 year ago qualify only with a verified Trending/daily delta (e.g. +700/day).
 
 ## Lessons
@@ -69,3 +74,5 @@
 - 2026-11-30: scheduled run, 14 new repos (5 AI / 5 security / 4 devtools); new security topic queries yielded 4; HN gave 0; trend: agent guardrails (evidence gates, read-only browser, hook rules) + anti-AI-agent defense.
 - 2026-11-30: published to repo-hunter @ f741b8e
 - 2026-12-01: scheduled run, 14 new repos (4 AI / 5 security / 5 devtools); Trending saturated with repeats, topic searches + HN (nvdriver) carried it; X 3 calls ~0 yield; trend: agent workspace infra (CoW worktrees, repo-native boards, VM sandboxes, session ledgers) + defending against AI attackers.
+- 2026-12-01: published to repo-hunter @ 158f0fb
+- 2026-12-02: scheduled run, 14 new repos (4 AI / 5 security / 5 devtools); Trending 0 picks (saturated), topic searches + HN (ty 1.0) carried it; X skipped; trend: measurable agents (benchmarks, CI/load measurement, cache cost) + local-first privacy tools.
