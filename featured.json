@@ -415,5 +415,89 @@
   "date": "2026-12-02",
   "area": "devtools",
   "stars": 96
+ },
+ {
+  "full_name": "wrong-nebula/forma",
+  "date": "2026-12-03",
+  "area": "ai",
+  "stars": 3184
+ },
+ {
+  "full_name": "zellige-ai/basinkv",
+  "date": "2026-12-03",
+  "area": "ai",
+  "stars": 162
+ },
+ {
+  "full_name": "bluesky-social/diderot",
+  "date": "2026-12-03",
+  "area": "ai",
+  "stars": 63
+ },
+ {
+  "full_name": "NandhaKishorM/sthiti",
+  "date": "2026-12-03",
+  "area": "ai",
+  "stars": 109
+ },
+ {
+  "full_name": "tornikeo/declaude",
+  "date": "2026-12-03",
+  "area": "security",
+  "stars": 74
+ },
+ {
+  "full_name": "Raven-Gt/ai-agent-attack-signatures",
+  "date": "2026-12-03",
+  "area": "security",
+  "stars": 45
+ },
+ {
+  "full_name": "inwpu/shadownet-benchmark",
+  "date": "2026-12-03",
+  "area": "security",
+  "stars": 41
+ },
+ {
+  "full_name": "Karib0u/binfera",
+  "date": "2026-12-03",
+  "area": "security",
+  "stars": 27
+ },
+ {
+  "full_name": "debugactiveprocess/MaldocTrace",
+  "date": "2026-12-03",
+  "area": "security",
+  "stars": 27
+ },
+ {
+  "full_name": "laravel/go",
+  "date": "2026-12-03",
+  "area": "devtools",
+  "stars": 1128
+ },
+ {
+  "full_name": "welcome-to-the-sunny-side/misa77",
+  "date": "2026-12-03",
+  "area": "devtools",
+  "stars": 278
+ },
+ {
+  "full_name": "hyscaler/HyScribe",
+  "date": "2026-12-03",
+  "area": "devtools",
+  "stars": 68
+ },
+ {
+  "full_name": "EveningStudy/verre",
+  "date": "2026-12-03",
+  "area": "devtools",
+  "stars": 61
+ },
+ {
+  "full_name": "Mayhopar/Starquix",
+  "date": "2026-12-03",
+  "area": "devtools",
+  "stars": 62
  }
 ]
