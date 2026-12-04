@@ -20,10 +20,10 @@
 ## Sources
 | source | tier | last useful | notes |
 |---|---|---|---|
-| github.com/trending (daily, weekly) | core | 2026-12-01 | 12-03: 0 picks again (22/31 already featured); fetch with curl (httpFetch truncates at 512KB before the list); official deltas; 12-01 and 12-02 saturated with already-featured repos (12-02: 0 picks); parse via '## owner / repo' blocks |
+| github.com/trending (daily, weekly) | core | 2026-12-04 | 12-04: 5 picks (openworker, openui, Droidspaces, qm, formal-math) after 3 empty days; 12-03: 0 picks again (22/31 already featured); fetch with curl (httpFetch truncates at 512KB before the list); official deltas; 12-01 and 12-02 saturated with already-featured repos (12-02: 0 picks); parse via '## owner / repo' blocks |
 | GitHub search created:>7d sorted by stars, per topic (llm, agent, mcp, ai-agents, claude-code, security, pentest, privacy, cli, devtools) | core | 2026-12-03 | 12-03: forma, basinkv, sthiti, declaude, verre, Starquix; 12-02: WebsiteBench, pocketrl, slipwing, cache-maxxing, redwitness, sealing-wax, tuomin, mergeon, joggernaut, vibe-breakpoint, huncrow |
 | GitHub search topics malware-analysis / ai-security / supply-chain-security / threat-detection (created:>30d) | watch | 2026-12-03 | 12-03: binfera, MaldocTrace, ai-agent-attack-signatures, shadownet; promoted to watch 12-02 (3 consecutive productive runs); 12-02: VoidBox | 11-30: 4 picks; 12-01: lasik, NIKKE-Launcher-Check, lurensic, hangar |
-| Hacker News front page / Show HN | core | 2026-12-03 | 12-03 laravel/go (263), misa77 (119), HyScribe; 12-02 ty 1.0 (641 pts);  llm.asm, fast-anything, data brokers; 12-01 nvdriver (905 pts) |
+| Hacker News front page / Show HN | core | 2026-12-04 | 12-04 MiniMax-M4 (528), ArtexPot (125), nixorium (144), registreasy; 12-03 laravel/go (263), misa77 (119), HyScribe; 12-02 ty 1.0 (641 pts);  llm.asm, fast-anything, data brokers; 12-01 nvdriver (905 pts) |
 | X searches for github.com links in focus areas | watch | 2026-11-29 | 12-02: skipped (0 calls, save shared quota); 12-01: 3 calls, url:github.com OR-batched, ~0 usable repo links (t.co not expanded); keep 3-call cap |
 | github.com/trending/<language> pages | trial | - | webFetch returns empty stub; use main daily/weekly pages instead |
 | GitHub search topic:local-first / topic:developer-tools -language:HTML (created:>14d) | trial | 2026-12-02 | added 12-01; developer-tools gave git-coworktree; 12-02 mergeon/huncrow/joggernaut |
@@ -49,7 +49,7 @@
 | topic:agent-skills created:>(now-10d) stars:>100 | 2026-12-02: 0 picks (design/marketing skills) |
 | topic:rag created:>(now-14d) stars:>60 (trial 12-03) | 2026-12-03: 1 (diderot) |
 | topic:codex / topic:agent created:>(now-10d) (trial 12-03) | 2026-12-03: 0 (skill marketing; topic:agent returned 0) |
-| topic:vulnerability-scanner created:>(now-30d) stars:>30 (trial 12-03) | 2026-12-03: not run (secondary rate limit); run early next time |
+| topic:vulnerability-scanner created:>(now-30d) stars:>30 (trial 12-03) | 2026-12-04: 0 new (only ARTEX-CC); 2nd run decides keep/drop |
 
 ## Selection rules
 - New or fast-rising, real working code, clear use case; skip awesome-lists and stubs unless exceptional.
@@ -57,6 +57,7 @@
 - Lure-farm pattern (2026-11-30): batches of "Free <Windows app>" / "<model> Standalone Windows CUDA FP8 portable" / "OSINT for Windows" repos from random-word accounts created the same day with 100-2000 stars; skip whole batch. Broad created:>7d stars:>500 search is now dominated by these.
 - More lure batches (2026-12-01): "<crypto> Sniper/MEV/Arbitrage Bot CLI x64" (topic:cli), "<model/app> Fp8 / Windows / Portable" (topic:llm, created same day), "Free Windows <game> modding/tools" (topic:developer-tools). Skip on sight.
 - More lure batches (2026-12-02): '<commercial app> Pro for Windows 10/11' in Rust (Fig/Kitty/Tabby terminal, VPN, NI instruments) from random accounts, ~300 stars each; '<Cisco/OpenAI launch …>' news-title repos with null language. Skip on sight.
+- More lure batches (2026-12-04): 'Community fork of <hot repo>' / '<hot repo>-extended' / '-community' with null language, created same day, ~210 stars each (kiri, orca, t3code, LocalSend, FreeLLMAPI, Claude-BugHunter); skip on sight.
 - Repos created >1 year ago qualify only with a verified Trending/daily delta (e.g. +700/day).
 
 ## Lessons
@@ -64,6 +65,7 @@
 - If a digest for the date already exists (e.g. manual afternoon run), append an evening edition rather than overwrite.
 - When Trending is saturated with already-featured repos (2026-12-01), topic searches + HN carry the run; check repo tree/contributors to separate real projects from lures.
 - GitHub search hits a secondary rate limit after ~19 rapid queries: run highest-yield security queries first and batch at most ~6 in parallel.
+- Unauthenticated api.github.com /readme hits 403 quickly; read READMEs with the GitHub connector getFileContents instead.
 - Self-reported benchmarks (speedups, token savings, download counts) must be labeled as self-reported in the entry.
 
 ## Recipe proposals
@@ -81,3 +83,5 @@
 - 2026-12-02: scheduled run, 14 new repos (4 AI / 5 security / 5 devtools); Trending 0 picks (saturated), topic searches + HN (ty 1.0) carried it; X skipped; trend: measurable agents (benchmarks, CI/load measurement, cache cost) + local-first privacy tools.
 - 2026-12-02: published to repo-hunter @ 1f1f052
 - 2026-12-03: scheduled run, 14 new repos (4 AI / 5 security / 5 devtools); Trending 0 picks for 3rd day, topic searches + HN (laravel/go, misa77, HyScribe) carried it; new trial rag gave diderot; terminal dropped; X skipped; trend: agent-native infra rewrites (Forma, BasinKV) + auditing AI itself (declaude, agent attack signatures).
+- 2026-12-03: published to repo-hunter @ e218aa9
+- 2026-12-04: scheduled run, 14 new repos (4 AI / 5 security / 5 devtools); Trending back with 5 picks, HN 4; vulnerability-scanner trial 0; new 'Community fork' lure pattern added; X skipped; trend: team/governed agents (OpenWorker, QM, Lumo) + attacking the AI attacker (ArtexPot vs audited ARTEX).

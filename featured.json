@@ -499,5 +499,89 @@
   "date": "2026-12-03",
   "area": "devtools",
   "stars": 62
+ },
+ {
+  "full_name": "andrewyng/openworker",
+  "date": "2026-12-04",
+  "area": "ai",
+  "stars": 20214
+ },
+ {
+  "full_name": "MiniMax-AI/MiniMax-M4",
+  "date": "2026-12-04",
+  "area": "ai",
+  "stars": 809
+ },
+ {
+  "full_name": "anthropics/formal-math",
+  "date": "2026-12-04",
+  "area": "ai",
+  "stars": 1856
+ },
+ {
+  "full_name": "TobiasLogic/stratavell",
+  "date": "2026-12-04",
+  "area": "ai",
+  "stars": 89
+ },
+ {
+  "full_name": "NebuSec/ArtexPot",
+  "date": "2026-12-04",
+  "area": "security",
+  "stars": 720
+ },
+ {
+  "full_name": "failsafe-security/artex",
+  "date": "2026-12-04",
+  "area": "security",
+  "stars": 1130
+ },
+ {
+  "full_name": "FzRsLLaSheR/PELens",
+  "date": "2026-12-04",
+  "area": "security",
+  "stars": 31
+ },
+ {
+  "full_name": "K3ysTr0K3R/HIRIS",
+  "date": "2026-12-04",
+  "area": "security",
+  "stars": 26
+ },
+ {
+  "full_name": "ProtonLumo/lumo-desktop",
+  "date": "2026-12-04",
+  "area": "security",
+  "stars": 118
+ },
+ {
+  "full_name": "yc-software/qm",
+  "date": "2026-12-04",
+  "area": "devtools",
+  "stars": 16227
+ },
+ {
+  "full_name": "thesysdev/openui",
+  "date": "2026-12-04",
+  "area": "devtools",
+  "stars": 16803
+ },
+ {
+  "full_name": "ravindu644/Droidspaces-OSS",
+  "date": "2026-12-04",
+  "area": "devtools",
+  "stars": 2919
+ },
+ {
+  "full_name": "dellarb/registreasy",
+  "date": "2026-12-04",
+  "area": "devtools",
+  "stars": 87
+ },
+ {
+  "full_name": "giovantenne/nixorium",
+  "date": "2026-12-04",
+  "area": "devtools",
+  "stars": 231
  }
 ]
