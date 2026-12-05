@@ -583,5 +583,89 @@
   "date": "2026-12-04",
   "area": "devtools",
   "stars": 231
+ },
+ {
+  "full_name": "stablyai/orca",
+  "date": "2026-12-05",
+  "area": "ai",
+  "stars": 157573
+ },
+ {
+  "full_name": "openai/math",
+  "date": "2026-12-05",
+  "area": "ai",
+  "stars": 18920
+ },
+ {
+  "full_name": "Niko1221/Strata",
+  "date": "2026-12-05",
+  "area": "ai",
+  "stars": 51548
+ },
+ {
+  "full_name": "jundot/omlx",
+  "date": "2026-12-05",
+  "area": "ai",
+  "stars": 24336
+ },
+ {
+  "full_name": "w01fb0ss/PiBot",
+  "date": "2026-12-05",
+  "area": "ai",
+  "stars": 857
+ },
+ {
+  "full_name": "Infisical/infisical",
+  "date": "2026-12-05",
+  "area": "security",
+  "stars": 31663
+ },
+ {
+  "full_name": "svespalec/OutsideIn",
+  "date": "2026-12-05",
+  "area": "security",
+  "stars": 85
+ },
+ {
+  "full_name": "Gathin23/cleanyourtv",
+  "date": "2026-12-05",
+  "area": "security",
+  "stars": 63239
+ },
+ {
+  "full_name": "therandomsecurityguy/signet",
+  "date": "2026-12-05",
+  "area": "security",
+  "stars": 233
+ },
+ {
+  "full_name": "Venky7514/Stalker-Search",
+  "date": "2026-12-05",
+  "area": "security",
+  "stars": 129
+ },
+ {
+  "full_name": "weavon/weavon",
+  "date": "2026-12-05",
+  "area": "devtools",
+  "stars": 517
+ },
+ {
+  "full_name": "mocasus/unprompted",
+  "date": "2026-12-05",
+  "area": "devtools",
+  "stars": 670
+ },
+ {
+  "full_name": "brunnojob/ForgeLabs",
+  "date": "2026-12-05",
+  "area": "devtools",
+  "stars": 85
+ },
+ {
+  "full_name": "parterburn/even-more-gestures",
+  "date": "2026-12-05",
+  "area": "devtools",
+  "stars": 61
  }
 ]

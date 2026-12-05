@@ -20,11 +20,11 @@
 ## Sources
 | source | tier | last useful | notes |
 |---|---|---|---|
-| github.com/trending (daily, weekly) | core | 2026-12-04 | 12-04: 5 picks (openworker, openui, Droidspaces, qm, formal-math) after 3 empty days; 12-03: 0 picks again (22/31 already featured); fetch with curl (httpFetch truncates at 512KB before the list); official deltas; 12-01 and 12-02 saturated with already-featured repos (12-02: 0 picks); parse via '## owner / repo' blocks |
-| GitHub search created:>7d sorted by stars, per topic (llm, agent, mcp, ai-agents, claude-code, security, pentest, privacy, cli, devtools) | core | 2026-12-03 | 12-03: forma, basinkv, sthiti, declaude, verre, Starquix; 12-02: WebsiteBench, pocketrl, slipwing, cache-maxxing, redwitness, sealing-wax, tuomin, mergeon, joggernaut, vibe-breakpoint, huncrow |
-| GitHub search topics malware-analysis / ai-security / supply-chain-security / threat-detection (created:>30d) | watch | 2026-12-03 | 12-03: binfera, MaldocTrace, ai-agent-attack-signatures, shadownet; promoted to watch 12-02 (3 consecutive productive runs); 12-02: VoidBox | 11-30: 4 picks; 12-01: lasik, NIKKE-Launcher-Check, lurensic, hangar |
-| Hacker News front page / Show HN | core | 2026-12-04 | 12-04 MiniMax-M4 (528), ArtexPot (125), nixorium (144), registreasy; 12-03 laravel/go (263), misa77 (119), HyScribe; 12-02 ty 1.0 (641 pts);  llm.asm, fast-anything, data brokers; 12-01 nvdriver (905 pts) |
-| X searches for github.com links in focus areas | watch | 2026-11-29 | 12-02: skipped (0 calls, save shared quota); 12-01: 3 calls, url:github.com OR-batched, ~0 usable repo links (t.co not expanded); keep 3-call cap |
+| github.com/trending (daily, weekly) | core | 2026-12-05 | 12-05: 4 picks (orca, Strata, omlx, infisical); 12-04: 5 picks (openworker, openui, Droidspaces, qm, formal-math) after 3 empty days; 12-03: 0 picks again (22/31 already featured); fetch with curl (httpFetch truncates at 512KB before the list); official deltas; 12-01 and 12-02 saturated with already-featured repos (12-02: 0 picks); parse via '## owner / repo' blocks |
+| GitHub search created:>7d sorted by stars, per topic (llm, agent, mcp, ai-agents, claude-code, security, pentest, privacy, cli, devtools) | core | 2026-12-05 | 12-05: OutsideIn (security), PiBot, signet, Stalker-Search, unprompted, ForgeLabs; connector search_repositories output gets truncated (1 item) — use unauthenticated api.github.com/search with 7s spacing (10/min); 12-03: forma, basinkv, sthiti, declaude, verre, Starquix; 12-02: WebsiteBench, pocketrl, slipwing, cache-maxxing, redwitness, sealing-wax, tuomin, mergeon, joggernaut, vibe-breakpoint, huncrow |
+| GitHub search topics malware-analysis / ai-security / supply-chain-security / threat-detection (created:>30d) | watch | 2026-12-03 | 12-05: 0 new (all already featured — saturated, consider widening to created:>45d or new topics); 12-03: binfera, MaldocTrace, ai-agent-attack-signatures, shadownet; promoted to watch 12-02 (3 consecutive productive runs); 12-02: VoidBox | 11-30: 4 picks; 12-01: lasik, NIKKE-Launcher-Check, lurensic, hangar |
+| Hacker News front page / Show HN | core | 2026-12-05 | 12-05 openai/math (221), CleanYourTV (555, repo found via site link), Weavon (331), even-more-gestures; use Algolia API front_page + show_hn + url:github.com; 12-04 MiniMax-M4 (528), ArtexPot (125), nixorium (144), registreasy; 12-03 laravel/go (263), misa77 (119), HyScribe; 12-02 ty 1.0 (641 pts);  llm.asm, fast-anything, data brokers; 12-01 nvdriver (905 pts) |
+| X searches for github.com links in focus areas | watch | 2026-11-29 | 12-03..12-05: skipped; demote/drop if still unused by ~12-13; 12-02: skipped (0 calls, save shared quota); 12-01: 3 calls, url:github.com OR-batched, ~0 usable repo links (t.co not expanded); keep 3-call cap |
 | github.com/trending/<language> pages | trial | - | webFetch returns empty stub; use main daily/weekly pages instead |
 | GitHub search topic:local-first / topic:developer-tools -language:HTML (created:>14d) | trial | 2026-12-02 | added 12-01; developer-tools gave git-coworktree; 12-02 mergeon/huncrow/joggernaut |
 | GitHub search topic:reverse-engineering / agent-skills (trial, added 12-02; terminal dropped 12-03) | trial | 2026-12-02 | 12-03 reverse-engineering: 0 picks (borland-reborn candidate); reverse-engineering gave runidbg (but game-recomp noise); agent-skills mostly skill marketing; terminal = 100% lure |
@@ -32,24 +32,25 @@
 ## Queries
 | query | last yield |
 |---|---|
-| topic:security created:>(now-14d) stars:>80 (GitHub search, sort stars) | 2026-11-29: 3 featured; 2026-12-01: SlopSquatShield |
-| topic:privacy created:>(now-20d) stars:>60 | 2026-11-29: 1 (Jiumi); 2026-12-01: 1 (sessionly) |
-| topic:pentest created:>(now-30d) stars:>40 | 2026-11-29: 1 (Copperhound); 2026-12-01: 0 |
+| topic:security created:>(now-14d) stars:>80 (GitHub search, sort stars) | 2026-11-29: 3 featured; 2026-12-01: SlopSquatShield; 2026-12-05: OutsideIn |
+| topic:privacy created:>(now-20d) stars:>60 | 2026-11-29: 1 (Jiumi); 2026-12-01: 1 (sessionly); 2026-12-05: Stalker-Search (rest ~50% lure: VPN Premium, community forks, Windows tweakers) |
+| topic:pentest created:>(now-30d) stars:>40 | 2026-11-29: 1 (Copperhound); 2026-12-01: 0; 2026-12-05: 0 (Kestrel candidate) |
 | topic:red-team created:>(now-30d) stars:>50 | 2026-11-29: 0 (mostly jailbreak/C2, skipped) |
 | topic:llm / mcp / cli created:>(now-9d) | 2026-11-29: songe, shrink-anything; 2026-11-30: opengame, open-artifact; 2026-12-01: flyx (llm), tdl-next (cli); llm/cli now >70% lure repos |
 | topic:malware-analysis created:>(now-30d) stars:>25 | 2026-11-30: 2 (gguf-radar, unmask); 2026-12-01: 2 (lasik, NIKKE-check) |
 | topic:ai-security created:>(now-30d) stars:>30 | 2026-11-30: 2 (open-guardrail, onlyread); 2026-12-01: 2 (lurensic, hangar) |
 | topic:threat-detection created:>(now-30d) stars:>25 | 2026-11-30: 1 (turingpot); 2026-12-01: 0 (only already-featured) |
-| topic:ai-agents / claude-code created:>(now-10d) stars:>120 | 2026-11-30: agent-desktop-fleet, 100x, clipy; 2026-12-01: clara, rea-games, Persistent-Agent |
-| topic:developer-tools created:>(now-16d) stars:>60 -language:HTML | 2026-12-01: git-coworktree (+clove); rest game-mod lure batch |
+| topic:ai-agents / claude-code created:>(now-10d) stars:>120 | 2026-11-30: agent-desktop-fleet, 100x, clipy; 2026-12-01: clara, rea-games, Persistent-Agent; 2026-12-05: unprompted (rest skill marketing / HTML lures) |
+| topic:developer-tools created:>(now-16d) stars:>60 -language:HTML | 2026-12-01: git-coworktree (+clove); rest game-mod lure batch; 2026-12-05: ForgeLabs (cli) |
 | topic:local-first created:>(now-16d) stars:>80 | 2026-12-01: 0 new (pop-agent candidate) |
-| topic:supply-chain-security created:>(now-30d) stars:>25 | 2026-12-01: 0 (only gguf-radar, signet) |
+| topic:supply-chain-security created:>(now-30d) stars:>25 | 2026-12-01: 0 (only gguf-radar, signet); 2026-12-05: signet (old candidate) |
 | topic:osint created:>(now-20d) | 2026-11-30: 0 (lure farm) |
 | topic:reverse-engineering created:>(now-30d) stars:>40 | 2026-12-02: 1 (runidbg); heavy game recomp/decompile noise |
 | topic:agent-skills created:>(now-10d) stars:>100 | 2026-12-02: 0 picks (design/marketing skills) |
-| topic:rag created:>(now-14d) stars:>60 (trial 12-03) | 2026-12-03: 1 (diderot) |
+| topic:rag created:>(now-14d) stars:>60 (trial 12-03) | 2026-12-03: 1 (diderot); 2026-12-05: 0 (HTML lures) |
+| topic:detection-engineering created:>(now-30d) stars:>20 (trial 12-05) | 2026-12-05: 0 new (1 result, already featured) |
 | topic:codex / topic:agent created:>(now-10d) (trial 12-03) | 2026-12-03: 0 (skill marketing; topic:agent returned 0) |
-| topic:vulnerability-scanner created:>(now-30d) stars:>30 (trial 12-03) | 2026-12-04: 0 new (only ARTEX-CC); 2nd run decides keep/drop |
+| topic:vulnerability-scanner — DROPPED 2026-12-05 | 12-04: 0 new; 12-05: 0 new (3 results, all featured/candidate); overlaps topic:security |
 
 ## Selection rules
 - New or fast-rising, real working code, clear use case; skip awesome-lists and stubs unless exceptional.
@@ -67,6 +68,9 @@
 - GitHub search hits a secondary rate limit after ~19 rapid queries: run highest-yield security queries first and batch at most ~6 in parallel.
 - Unauthenticated api.github.com /readme hits 403 quickly; read READMEs with the GitHub connector getFileContents instead.
 - Self-reported benchmarks (speedups, token savings, download counts) must be labeled as self-reported in the entry.
+- GitHub connector search_repositories (write_to_file) returns truncated items; use unauthenticated api.github.com/search/repositories paced 7s apart (10/min), and raw.githubusercontent.com/<repo>/HEAD/README.md for READMEs (no rate limit hit).
+- HN posts often link a product site, not GitHub (CleanYourTV): grep the site for a github.com link before discarding.
+- Security PoCs of protection-bypass research (OutsideIn): describe the defensive relevance only, never the bypass mechanics.
 
 ## Recipe proposals
 | id | date | proposed change | evidence | status |
@@ -85,3 +89,5 @@
 - 2026-12-03: scheduled run, 14 new repos (4 AI / 5 security / 5 devtools); Trending 0 picks for 3rd day, topic searches + HN (laravel/go, misa77, HyScribe) carried it; new trial rag gave diderot; terminal dropped; X skipped; trend: agent-native infra rewrites (Forma, BasinKV) + auditing AI itself (declaude, agent attack signatures).
 - 2026-12-03: published to repo-hunter @ e218aa9
 - 2026-12-04: scheduled run, 14 new repos (4 AI / 5 security / 5 devtools); Trending back with 5 picks, HN 4; vulnerability-scanner trial 0; new 'Community fork' lure pattern added; X skipped; trend: team/governed agents (OpenWorker, QM, Lumo) + attacking the AI attacker (ArtexPot vs audited ARTEX).
+- 2026-12-04: published to repo-hunter @ 189478d
+- 2026-12-05: scheduled run, 14 new repos (5 AI / 5 security / 4 devtools); Trending 4, HN 4, topic searches 6; vulnerability-scanner trial dropped after 2 empty runs; detection-engineering trial added (0); search moved to paced unauthenticated API; X skipped; trend: mass-market agent orchestration (Orca +14k/week) + local MoE offload to RAM/SSD (Strata, oMLX) + models doing math (openai/math).
