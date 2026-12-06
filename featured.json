@@ -667,5 +667,89 @@
   "date": "2026-12-05",
   "area": "devtools",
   "stars": 61
+ },
+ {
+  "full_name": "openai/mcpfs",
+  "date": "2026-12-06",
+  "area": "ai",
+  "stars": 2263
+ },
+ {
+  "full_name": "google-deepmind/formal-papers",
+  "date": "2026-12-06",
+  "area": "ai",
+  "stars": 648
+ },
+ {
+  "full_name": "baidu/Unlimited-SVG",
+  "date": "2026-12-06",
+  "area": "ai",
+  "stars": 3223
+ },
+ {
+  "full_name": "debpalash/VoiceStudio",
+  "date": "2026-12-06",
+  "area": "ai",
+  "stars": 123942
+ },
+ {
+  "full_name": "haschka/qe",
+  "date": "2026-12-06",
+  "area": "ai",
+  "stars": 21
+ },
+ {
+  "full_name": "jedisct1/minisign",
+  "date": "2026-12-06",
+  "area": "security",
+  "stars": 2938
+ },
+ {
+  "full_name": "microtun/microtun-boot",
+  "date": "2026-12-06",
+  "area": "security",
+  "stars": 60
+ },
+ {
+  "full_name": "DrCintas/quantum-safe",
+  "date": "2026-12-06",
+  "area": "security",
+  "stars": 92
+ },
+ {
+  "full_name": "Adjureee/mcp-bench",
+  "date": "2026-12-06",
+  "area": "security",
+  "stars": 61
+ },
+ {
+  "full_name": "kunkundi/crossdesk",
+  "date": "2026-12-06",
+  "area": "devtools",
+  "stars": 11977
+ },
+ {
+  "full_name": "bts-io/codehawk",
+  "date": "2026-12-06",
+  "area": "devtools",
+  "stars": 60
+ },
+ {
+  "full_name": "jwuthri-cloud/QuireAi",
+  "date": "2026-12-06",
+  "area": "devtools",
+  "stars": 91
+ },
+ {
+  "full_name": "sidharthrajaram/walle",
+  "date": "2026-12-06",
+  "area": "devtools",
+  "stars": 231
+ },
+ {
+  "full_name": "jlruedab/clifr",
+  "date": "2026-12-06",
+  "area": "devtools",
+  "stars": 36
  }
 ]
