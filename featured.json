@@ -751,5 +751,89 @@
   "date": "2026-12-06",
   "area": "devtools",
   "stars": 36
+ },
+ {
+  "full_name": "magnitudedev/magnitude",
+  "date": "2026-12-07",
+  "area": "ai",
+  "stars": 11149
+ },
+ {
+  "full_name": "jesdga95/basalt",
+  "date": "2026-12-07",
+  "area": "ai",
+  "stars": 3816
+ },
+ {
+  "full_name": "NVlabs/nanolize",
+  "date": "2026-12-07",
+  "area": "ai",
+  "stars": 128
+ },
+ {
+  "full_name": "HKUDS/Game-Anything",
+  "date": "2026-12-07",
+  "area": "ai",
+  "stars": 1773
+ },
+ {
+  "full_name": "d3xvn/pawn",
+  "date": "2026-12-07",
+  "area": "ai",
+  "stars": 238
+ },
+ {
+  "full_name": "EspressoSystems/PQSB",
+  "date": "2026-12-07",
+  "area": "security",
+  "stars": 153
+ },
+ {
+  "full_name": "Keutonim/VulnDog",
+  "date": "2026-12-07",
+  "area": "security",
+  "stars": 46
+ },
+ {
+  "full_name": "mroyyan/josjis",
+  "date": "2026-12-07",
+  "area": "security",
+  "stars": 84
+ },
+ {
+  "full_name": "rootfaiyaz/argus",
+  "date": "2026-12-07",
+  "area": "security",
+  "stars": 118
+ },
+ {
+  "full_name": "flectar/mail",
+  "date": "2026-12-07",
+  "area": "devtools",
+  "stars": 2602
+ },
+ {
+  "full_name": "tt-a1i/archify",
+  "date": "2026-12-07",
+  "area": "devtools",
+  "stars": 104949
+ },
+ {
+  "full_name": "boracomet/go-anything",
+  "date": "2026-12-07",
+  "area": "devtools",
+  "stars": 156
+ },
+ {
+  "full_name": "maam00/fujikit",
+  "date": "2026-12-07",
+  "area": "devtools",
+  "stars": 240
+ },
+ {
+  "full_name": "boutell/tinydvd",
+  "date": "2026-12-07",
+  "area": "devtools",
+  "stars": 53
  }
 ]
