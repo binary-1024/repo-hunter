@@ -835,5 +835,83 @@
   "date": "2026-12-07",
   "area": "devtools",
   "stars": 53
+ },
+ {
+  "full_name": "MiniMax-AI/MFlashKV",
+  "date": "2026-12-08",
+  "area": "ai",
+  "stars": 2183
+ },
+ {
+  "full_name": "opensetlabs/openset-llm",
+  "date": "2026-12-08",
+  "area": "ai",
+  "stars": 3580
+ },
+ {
+  "full_name": "dangxingyu/megakernel-zoo",
+  "date": "2026-12-08",
+  "area": "ai",
+  "stars": 72
+ },
+ {
+  "full_name": "RinDig/icm-architect",
+  "date": "2026-12-08",
+  "area": "ai",
+  "stars": 9682
+ },
+ {
+  "full_name": "BitterSecurity/Decepticon",
+  "date": "2026-12-08",
+  "area": "security",
+  "stars": 8954
+ },
+ {
+  "full_name": "lazyalex616/m01-b01-inner",
+  "date": "2026-12-08",
+  "area": "security",
+  "stars": 80
+ },
+ {
+  "full_name": "Mingo07-dev/Clean_your_phone",
+  "date": "2026-12-08",
+  "area": "security",
+  "stars": 236
+ },
+ {
+  "full_name": "PelagionRobotics/pelagion-quantum-handshake",
+  "date": "2026-12-08",
+  "area": "security",
+  "stars": 12
+ },
+ {
+  "full_name": "jackwener/OpenCLI",
+  "date": "2026-12-08",
+  "area": "devtools",
+  "stars": 32582
+ },
+ {
+  "full_name": "samyfodil/musql",
+  "date": "2026-12-08",
+  "area": "devtools",
+  "stars": 164
+ },
+ {
+  "full_name": "opsh-dev/opsh",
+  "date": "2026-12-08",
+  "area": "devtools",
+  "stars": 28
+ },
+ {
+  "full_name": "shiolabs/nami",
+  "date": "2026-12-08",
+  "area": "devtools",
+  "stars": 73
+ },
+ {
+  "full_name": "matu6968/open-mt7601u-fw",
+  "date": "2026-12-08",
+  "area": "devtools",
+  "stars": 134
  }
 ]
