@@ -913,5 +913,83 @@
   "date": "2026-12-08",
   "area": "devtools",
   "stars": 134
+ },
+ {
+  "full_name": "hindsightai/hindsight",
+  "date": "2026-12-09",
+  "area": "ai",
+  "stars": 66994
+ },
+ {
+  "full_name": "Asymptote-Labs/agent-beacon",
+  "date": "2026-12-09",
+  "area": "ai",
+  "stars": 4298
+ },
+ {
+  "full_name": "mksglu/context-mode",
+  "date": "2026-12-09",
+  "area": "ai",
+  "stars": 35244
+ },
+ {
+  "full_name": "chenwainuo/qwen4_fast",
+  "date": "2026-12-09",
+  "area": "ai",
+  "stars": 89
+ },
+ {
+  "full_name": "sahenjp/mekiki",
+  "date": "2026-12-09",
+  "area": "security",
+  "stars": 110
+ },
+ {
+  "full_name": "Artem-Kornilov-pro/firebreak",
+  "date": "2026-12-09",
+  "area": "security",
+  "stars": 29
+ },
+ {
+  "full_name": "jmmana/sqlguardllm",
+  "date": "2026-12-09",
+  "area": "security",
+  "stars": 26
+ },
+ {
+  "full_name": "superloglabs/yikes",
+  "date": "2026-12-09",
+  "area": "security",
+  "stars": 3
+ },
+ {
+  "full_name": "Xrypt-Wallet/Xrypt-Wallet",
+  "date": "2026-12-09",
+  "area": "security",
+  "stars": 152
+ },
+ {
+  "full_name": "google/anneal",
+  "date": "2026-12-09",
+  "area": "devtools",
+  "stars": 2023
+ },
+ {
+  "full_name": "cloudflare/cf",
+  "date": "2026-12-09",
+  "area": "devtools",
+  "stars": 1175
+ },
+ {
+  "full_name": "riseandignite/minimail",
+  "date": "2026-12-09",
+  "area": "devtools",
+  "stars": 55
+ },
+ {
+  "full_name": "agnogad/ohmyrust",
+  "date": "2026-12-09",
+  "area": "devtools",
+  "stars": 297
  }
 ]
