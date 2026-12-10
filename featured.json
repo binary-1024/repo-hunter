@@ -991,5 +991,83 @@
   "date": "2026-12-09",
   "area": "devtools",
   "stars": 297
+ },
+ {
+  "full_name": "MiniMax-AI/minimax-code",
+  "date": "2026-12-10",
+  "area": "ai",
+  "stars": 2830
+ },
+ {
+  "full_name": "langbot-app/LangBot",
+  "date": "2026-12-10",
+  "area": "ai",
+  "stars": 21250
+ },
+ {
+  "full_name": "facebookresearch/universal-brain",
+  "date": "2026-12-10",
+  "area": "ai",
+  "stars": 930
+ },
+ {
+  "full_name": "andylizf/open-daytona",
+  "date": "2026-12-10",
+  "area": "ai",
+  "stars": 341
+ },
+ {
+  "full_name": "dhruvil-codes/airgap",
+  "date": "2026-12-10",
+  "area": "security",
+  "stars": 30
+ },
+ {
+  "full_name": "DebugDyanmo/skillaudit",
+  "date": "2026-12-10",
+  "area": "security",
+  "stars": 21
+ },
+ {
+  "full_name": "Voskan/vulncheck",
+  "date": "2026-12-10",
+  "area": "security",
+  "stars": 28
+ },
+ {
+  "full_name": "DanielSYN/SAFEAI",
+  "date": "2026-12-10",
+  "area": "security",
+  "stars": 123
+ },
+ {
+  "full_name": "tiann/iDroid",
+  "date": "2026-12-10",
+  "area": "devtools",
+  "stars": 3721
+ },
+ {
+  "full_name": "zed-industries/gpui",
+  "date": "2026-12-10",
+  "area": "devtools",
+  "stars": 4137
+ },
+ {
+  "full_name": "goccy/go-linux",
+  "date": "2026-12-10",
+  "area": "devtools",
+  "stars": 340
+ },
+ {
+  "full_name": "fzakaria/tabc",
+  "date": "2026-12-10",
+  "area": "devtools",
+  "stars": 504
+ },
+ {
+  "full_name": "laravel/rust",
+  "date": "2026-12-10",
+  "area": "devtools",
+  "stars": 3077
  }
 ]
