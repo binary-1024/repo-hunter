@@ -1069,5 +1069,89 @@
   "date": "2026-12-10",
   "area": "devtools",
   "stars": 3077
+ },
+ {
+  "full_name": "DietrichGebert/ponytail",
+  "date": "2026-12-11",
+  "area": "ai",
+  "stars": 208938
+ },
+ {
+  "full_name": "weave-os/router",
+  "date": "2026-12-11",
+  "area": "ai",
+  "stars": 5882
+ },
+ {
+  "full_name": "warpdotdev/open-factory-spec",
+  "date": "2026-12-11",
+  "area": "ai",
+  "stars": 450
+ },
+ {
+  "full_name": "browser-use/ui-harness",
+  "date": "2026-12-11",
+  "area": "ai",
+  "stars": 91
+ },
+ {
+  "full_name": "Covex-Code/covex-neuron",
+  "date": "2026-12-11",
+  "area": "ai",
+  "stars": 3184
+ },
+ {
+  "full_name": "cloudflare/security-audit-skill",
+  "date": "2026-12-11",
+  "area": "security",
+  "stars": 84561
+ },
+ {
+  "full_name": "sai2fast/zword",
+  "date": "2026-12-11",
+  "area": "security",
+  "stars": 2432
+ },
+ {
+  "full_name": "therandomsecurityguy/aperture",
+  "date": "2026-12-11",
+  "area": "security",
+  "stars": 156
+ },
+ {
+  "full_name": "4PMs/Tempera-release",
+  "date": "2026-12-11",
+  "area": "security",
+  "stars": 21
+ },
+ {
+  "full_name": "anomalyco/tear",
+  "date": "2026-12-11",
+  "area": "devtools",
+  "stars": 1293
+ },
+ {
+  "full_name": "vercel-labs/tui",
+  "date": "2026-12-11",
+  "area": "devtools",
+  "stars": 798
+ },
+ {
+  "full_name": "xtool-org/xtool",
+  "date": "2026-12-11",
+  "area": "devtools",
+  "stars": 17229
+ },
+ {
+  "full_name": "seg6/underlay",
+  "date": "2026-12-11",
+  "area": "devtools",
+  "stars": 88
+ },
+ {
+  "full_name": "Aditya1404Sal/wasmdroid",
+  "date": "2026-12-11",
+  "area": "devtools",
+  "stars": 1285
  }
 ]
