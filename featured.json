@@ -1153,5 +1153,89 @@
   "date": "2026-12-11",
   "area": "devtools",
   "stars": 1285
+ },
+ {
+  "full_name": "CopilotKit/OpenBot",
+  "date": "2026-12-12",
+  "area": "ai",
+  "stars": 15349
+ },
+ {
+  "full_name": "charmbracelet/crush",
+  "date": "2026-12-12",
+  "area": "ai",
+  "stars": 29586
+ },
+ {
+  "full_name": "weightspacelabs/theta",
+  "date": "2026-12-12",
+  "area": "ai",
+  "stars": 691
+ },
+ {
+  "full_name": "ACE-Music/ACE-Music-V1-Flash",
+  "date": "2026-12-12",
+  "area": "ai",
+  "stars": 894
+ },
+ {
+  "full_name": "erkamyaman/sleepytoken",
+  "date": "2026-12-12",
+  "area": "ai",
+  "stars": 1017
+ },
+ {
+  "full_name": "koala73/worldmonitor",
+  "date": "2026-12-12",
+  "area": "security",
+  "stars": 93254
+ },
+ {
+  "full_name": "Elfonie/TypePatchLLM",
+  "date": "2026-12-12",
+  "area": "security",
+  "stars": 35
+ },
+ {
+  "full_name": "valeria-org/architectura",
+  "date": "2026-12-12",
+  "area": "security",
+  "stars": 68
+ },
+ {
+  "full_name": "hurrell87/family-locator",
+  "date": "2026-12-12",
+  "area": "security",
+  "stars": 145
+ },
+ {
+  "full_name": "jart/cosmopolitan",
+  "date": "2026-12-12",
+  "area": "devtools",
+  "stars": 21669
+ },
+ {
+  "full_name": "portable-markdown/pmd-rs",
+  "date": "2026-12-12",
+  "area": "devtools",
+  "stars": 127
+ },
+ {
+  "full_name": "papapitufo/atlas",
+  "date": "2026-12-12",
+  "area": "devtools",
+  "stars": 641
+ },
+ {
+  "full_name": "michidk/sidebyside",
+  "date": "2026-12-12",
+  "area": "devtools",
+  "stars": 182
+ },
+ {
+  "full_name": "embeddedci-com/pcb-router",
+  "date": "2026-12-12",
+  "area": "devtools",
+  "stars": 67
  }
 ]
