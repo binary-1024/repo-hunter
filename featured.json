@@ -1237,5 +1237,83 @@
   "date": "2026-12-12",
   "area": "devtools",
   "stars": 67
+ },
+ {
+  "full_name": "AlexsJones/llmfit",
+  "date": "2026-12-13",
+  "area": "ai",
+  "stars": 40026
+ },
+ {
+  "full_name": "Generated-Computers/GCPU",
+  "date": "2026-12-13",
+  "area": "ai",
+  "stars": 125
+ },
+ {
+  "full_name": "shengshu-ai/Vidu-S3",
+  "date": "2026-12-13",
+  "area": "ai",
+  "stars": 1579
+ },
+ {
+  "full_name": "seeARMS/keystone",
+  "date": "2026-12-13",
+  "area": "ai",
+  "stars": 1484
+ },
+ {
+  "full_name": "safe-c-project/safe-c",
+  "date": "2026-12-13",
+  "area": "security",
+  "stars": 452
+ },
+ {
+  "full_name": "Azzurriii/egron",
+  "date": "2026-12-13",
+  "area": "security",
+  "stars": 227
+ },
+ {
+  "full_name": "Exploit-Garbage/Plumb",
+  "date": "2026-12-13",
+  "area": "security",
+  "stars": 168
+ },
+ {
+  "full_name": "Falknat/VoxAuth",
+  "date": "2026-12-13",
+  "area": "security",
+  "stars": 177
+ },
+ {
+  "full_name": "plainprince/pwb",
+  "date": "2026-12-13",
+  "area": "security",
+  "stars": 156
+ },
+ {
+  "full_name": "rokartur/rscode",
+  "date": "2026-12-13",
+  "area": "devtools",
+  "stars": 3087
+ },
+ {
+  "full_name": "marselnenaj/tachyon",
+  "date": "2026-12-13",
+  "area": "devtools",
+  "stars": 374
+ },
+ {
+  "full_name": "LewisOrton/tailremote",
+  "date": "2026-12-13",
+  "area": "devtools",
+  "stars": 785
+ },
+ {
+  "full_name": "DominikScholz/walzer",
+  "date": "2026-12-13",
+  "area": "devtools",
+  "stars": 772
  }
 ]
