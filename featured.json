@@ -1315,5 +1315,83 @@
   "date": "2026-12-13",
   "area": "devtools",
   "stars": 772
+ },
+ {
+  "full_name": "heygen-com/hyperframes",
+  "date": "2026-12-14",
+  "area": "AI",
+  "stars": 102923
+ },
+ {
+  "full_name": "anomalyco/baku",
+  "date": "2026-12-14",
+  "area": "AI",
+  "stars": 550
+ },
+ {
+  "full_name": "gogoymh/ontology-anything",
+  "date": "2026-12-14",
+  "area": "AI",
+  "stars": 603
+ },
+ {
+  "full_name": "HyunSeob/droidpod",
+  "date": "2026-12-14",
+  "area": "AI",
+  "stars": 234
+ },
+ {
+  "full_name": "KeygraphHQ/shannon",
+  "date": "2026-12-14",
+  "area": "security",
+  "stars": 53818
+ },
+ {
+  "full_name": "Seren0721/Biaz",
+  "date": "2026-12-14",
+  "area": "security",
+  "stars": 225
+ },
+ {
+  "full_name": "N0b1e6/Ncode",
+  "date": "2026-12-14",
+  "area": "security",
+  "stars": 63
+ },
+ {
+  "full_name": "dkssudgo112/dynamic-immunity",
+  "date": "2026-12-14",
+  "area": "security",
+  "stars": 51
+ },
+ {
+  "full_name": "TheRohit/lookout",
+  "date": "2026-12-14",
+  "area": "security",
+  "stars": 111
+ },
+ {
+  "full_name": "stefanpenner/git-mq",
+  "date": "2026-12-14",
+  "area": "devtools",
+  "stars": 127
+ },
+ {
+  "full_name": "0xff-ai/ael",
+  "date": "2026-12-14",
+  "area": "devtools",
+  "stars": 323
+ },
+ {
+  "full_name": "pirateface/pirateface_cli",
+  "date": "2026-12-14",
+  "area": "devtools",
+  "stars": 146
+ },
+ {
+  "full_name": "kongweiguang/nndesk",
+  "date": "2026-12-14",
+  "area": "devtools",
+  "stars": 87
  }
 ]
