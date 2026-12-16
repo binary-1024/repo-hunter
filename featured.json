@@ -1,1483 +1,1550 @@
 [
- {
-  "full_name": "n8n-io/nod",
-  "date": "2026-11-29",
-  "area": "ai"
- },
- {
-  "full_name": "alesha-pro/llm.asm",
-  "date": "2026-11-29",
-  "area": "ai"
- },
- {
-  "full_name": "google-labs-code/stitch-skills",
-  "date": "2026-11-29",
-  "area": "ai"
- },
- {
-  "full_name": "backnotprop/plannotator",
-  "date": "2026-11-29",
-  "area": "ai"
- },
- {
-  "full_name": "mvanhorn/last30days-skill",
-  "date": "2026-11-29",
-  "area": "ai"
- },
- {
-  "full_name": "elementalsouls/Claude-BugHunter",
-  "date": "2026-11-29",
-  "area": "security"
- },
- {
-  "full_name": "BaaRai/ARTEX",
-  "date": "2026-11-29",
-  "area": "security"
- },
- {
-  "full_name": "gary23w/f-ck_data_brokers",
-  "date": "2026-11-29",
-  "area": "security"
- },
- {
-  "full_name": "ThreatDefence/agentic-attack-detections",
-  "date": "2026-11-29",
-  "area": "security"
- },
- {
-  "full_name": "erkamyaman/safe-anything",
-  "date": "2026-11-29",
-  "area": "security"
- },
- {
-  "full_name": "GoogleChrome/modern-web-guidance-src",
-  "date": "2026-11-29",
-  "area": "devtools"
- },
- {
-  "full_name": "alibaba/open-code-review",
-  "date": "2026-11-29",
-  "area": "devtools"
- },
- {
-  "full_name": "EL4CTEO/fast-anything",
-  "date": "2026-11-29",
-  "area": "devtools"
- },
- {
-  "full_name": "mjmirza/app-store-compliance",
-  "date": "2026-11-29",
-  "area": "devtools"
- },
- {
-  "full_name": "meta/astryx",
-  "date": "2026-11-29",
-  "area": "devtools"
- },
- {
-  "full_name": "HKUDS/CLI-Anything",
-  "date": "2026-11-29",
-  "area": "ai",
-  "stars": 67892
- },
- {
-  "full_name": "cursor/plugins",
-  "date": "2026-11-29",
-  "area": "ai",
-  "stars": 20279
- },
- {
-  "full_name": "ag-ui-protocol/ag-ui",
-  "date": "2026-11-29",
-  "area": "ai",
-  "stars": 22125
- },
- {
-  "full_name": "sous-labs/songe",
-  "date": "2026-11-29",
-  "area": "ai",
-  "stars": 1031
- },
- {
-  "full_name": "jingyaogong/minimind",
-  "date": "2026-11-29",
-  "area": "ai",
-  "stars": 72796
- },
- {
-  "full_name": "vulnix0x4/a-better-antivirus",
-  "date": "2026-11-29",
-  "area": "security",
-  "stars": 313
- },
- {
-  "full_name": "RobustaStudio/semsec",
-  "date": "2026-11-29",
-  "area": "security",
-  "stars": 169
- },
- {
-  "full_name": "CybeDefend/cybedefend",
-  "date": "2026-11-29",
-  "area": "security",
-  "stars": 164
- },
- {
-  "full_name": "BenTheCyberOne/Copperhound",
-  "date": "2026-11-29",
-  "area": "security",
-  "stars": 70
- },
- {
-  "full_name": "ybblab/Jiumi",
-  "date": "2026-11-29",
-  "area": "security",
-  "stars": 1853
- },
- {
-  "full_name": "cathrynlavery/diagram-design",
-  "date": "2026-11-29",
-  "area": "devtools",
-  "stars": 75235
- },
- {
-  "full_name": "kajisho5/ffmpeg-skill",
-  "date": "2026-11-29",
-  "area": "devtools",
-  "stars": 12493
- },
- {
-  "full_name": "EL4CTEO/shrink-anything",
-  "date": "2026-11-29",
-  "area": "devtools",
-  "stars": 433
- },
- {
-  "full_name": "Tracer-Cloud/opensre",
-  "date": "2026-11-29",
-  "area": "devtools",
-  "stars": 16562
- },
- {
-  "full_name": "ChromeDevTools/chrome-devtools-mcp",
-  "date": "2026-11-29",
-  "area": "devtools",
-  "stars": 59780
- },
- {
-  "full_name": "nexu-io/opengame",
-  "date": "2026-11-30",
-  "area": "ai",
-  "stars": 3993
- },
- {
-  "full_name": "JimLiu/open-artifact",
-  "date": "2026-11-30",
-  "area": "ai",
-  "stars": 831
- },
- {
-  "full_name": "CodeGeek04/agent-desktop-fleet",
-  "date": "2026-11-30",
-  "area": "ai",
-  "stars": 219
- },
- {
-  "full_name": "zhouxiaoka/autoclip",
-  "date": "2026-11-30",
-  "area": "ai",
-  "stars": 19181
- },
- {
-  "full_name": "DeadInternetStudios/100x-engineer-skill",
-  "date": "2026-11-30",
-  "area": "ai",
-  "stars": 2674
- },
- {
-  "full_name": "Root0ne/gguf-radar",
-  "date": "2026-11-30",
-  "area": "security",
-  "stars": 478
- },
- {
-  "full_name": "alibaba/open-guardrail",
-  "date": "2026-11-30",
-  "area": "security",
-  "stars": 88
- },
- {
-  "full_name": "onlyreadai/onlyread",
-  "date": "2026-11-30",
-  "area": "security",
-  "stars": 106
- },
- {
-  "full_name": "njuj/unmask",
-  "date": "2026-11-30",
-  "area": "security",
-  "stars": 122
- },
- {
-  "full_name": "tracebit-com/turingpot",
-  "date": "2026-11-30",
-  "area": "security",
-  "stars": 55
- },
- {
-  "full_name": "itsthecsguy/ratchet",
-  "date": "2026-11-30",
-  "area": "devtools",
-  "stars": 155
- },
- {
-  "full_name": "koorchik/swarmy",
-  "date": "2026-11-30",
-  "area": "devtools",
-  "stars": 102
- },
- {
-  "full_name": "clipy-recorder/clipy",
-  "date": "2026-11-30",
-  "area": "devtools",
-  "stars": 1627
- },
- {
-  "full_name": "AlexSergey/fresher",
-  "date": "2026-11-30",
-  "area": "devtools",
-  "stars": 482
- },
- {
-  "full_name": "enwove/flyx",
-  "date": "2026-12-01",
-  "area": "ai",
-  "stars": 211
- },
- {
-  "full_name": "sherwinvishesh/clara",
-  "date": "2026-12-01",
-  "area": "ai",
-  "stars": 396
- },
- {
-  "full_name": "erkamyaman/rea-games",
-  "date": "2026-12-01",
-  "area": "ai",
-  "stars": 617
- },
- {
-  "full_name": "langchain-samples/Persistent-Agent",
-  "date": "2026-12-01",
-  "area": "ai",
-  "stars": 195
- },
- {
-  "full_name": "agivanttechnologies/SlopSquatShield",
-  "date": "2026-12-01",
-  "area": "security",
-  "stars": 84
- },
- {
-  "full_name": "pktq/lasik",
-  "date": "2026-12-01",
-  "area": "security",
-  "stars": 164
- },
- {
-  "full_name": "MotherSphere/NIKKE-Launcher-Check",
-  "date": "2026-12-01",
-  "area": "security",
-  "stars": 119
- },
- {
-  "full_name": "agenticslabs-xyz/lurensic",
-  "date": "2026-12-01",
-  "area": "security",
-  "stars": 49
- },
- {
-  "full_name": "baseguard/hangar",
-  "date": "2026-12-01",
-  "area": "security",
-  "stars": 114
- },
- {
-  "full_name": "QuixiAI/nvdriver",
-  "date": "2026-12-01",
-  "area": "devtools",
-  "stars": 2808
- },
- {
-  "full_name": "dwisiswant0/git-coworktree",
-  "date": "2026-12-01",
-  "area": "devtools",
-  "stars": 118
- },
- {
-  "full_name": "beautifulrem/tdl-next",
-  "date": "2026-12-01",
-  "area": "devtools",
-  "stars": 1416
- },
- {
-  "full_name": "KIvanow/sessionly",
-  "date": "2026-12-01",
-  "area": "devtools",
-  "stars": 189
- },
- {
-  "full_name": "XiaoYouChR/Ghost-Downloader-3",
-  "date": "2026-12-01",
-  "area": "devtools",
-  "stars": 22470
- },
- {
-  "full_name": "TIGER-AI-Lab/WebsiteBench",
-  "date": "2026-12-02",
-  "area": "ai",
-  "stars": 898
- },
- {
-  "full_name": "dualverse-ai/pocketrl",
-  "date": "2026-12-02",
-  "area": "ai",
-  "stars": 104
- },
- {
-  "full_name": "narmi924/slipwing",
-  "date": "2026-12-02",
-  "area": "ai",
-  "stars": 106
- },
- {
-  "full_name": "5m0k3/cache-maxxing",
-  "date": "2026-12-02",
-  "area": "ai",
-  "stars": 99
- },
- {
-  "full_name": "capture0x/redwitness",
-  "date": "2026-12-02",
-  "area": "security",
-  "stars": 80
- },
- {
-  "full_name": "ParityLock/VoidBox",
-  "date": "2026-12-02",
-  "area": "security",
-  "stars": 48
- },
- {
-  "full_name": "tiwe0/runidbg",
-  "date": "2026-12-02",
-  "area": "security",
-  "stars": 117
- },
- {
-  "full_name": "Huai-Tian/sealing-wax",
-  "date": "2026-12-02",
-  "area": "security",
-  "stars": 96
- },
- {
-  "full_name": "Chen-Yu-Qing2005/tuomin",
-  "date": "2026-12-02",
-  "area": "security",
-  "stars": 128
- },
- {
-  "full_name": "astral-sh/ty",
-  "date": "2026-12-02",
-  "area": "devtools",
-  "stars": 20370
- },
- {
-  "full_name": "Spilveru/mergeon",
-  "date": "2026-12-02",
-  "area": "devtools",
-  "stars": 71
- },
- {
-  "full_name": "usejog/joggernaut",
-  "date": "2026-12-02",
-  "area": "devtools",
-  "stars": 74
- },
- {
-  "full_name": "globalmpc/vibe-breakpoint",
-  "date": "2026-12-02",
-  "area": "devtools",
-  "stars": 61
- },
- {
-  "full_name": "Licoy/huncrow",
-  "date": "2026-12-02",
-  "area": "devtools",
-  "stars": 96
- },
- {
-  "full_name": "wrong-nebula/forma",
-  "date": "2026-12-03",
-  "area": "ai",
-  "stars": 3184
- },
- {
-  "full_name": "zellige-ai/basinkv",
-  "date": "2026-12-03",
-  "area": "ai",
-  "stars": 162
- },
- {
-  "full_name": "bluesky-social/diderot",
-  "date": "2026-12-03",
-  "area": "ai",
-  "stars": 63
- },
- {
-  "full_name": "NandhaKishorM/sthiti",
-  "date": "2026-12-03",
-  "area": "ai",
-  "stars": 109
- },
- {
-  "full_name": "tornikeo/declaude",
-  "date": "2026-12-03",
-  "area": "security",
-  "stars": 74
- },
- {
-  "full_name": "Raven-Gt/ai-agent-attack-signatures",
-  "date": "2026-12-03",
-  "area": "security",
-  "stars": 45
- },
- {
-  "full_name": "inwpu/shadownet-benchmark",
-  "date": "2026-12-03",
-  "area": "security",
-  "stars": 41
- },
- {
-  "full_name": "Karib0u/binfera",
-  "date": "2026-12-03",
-  "area": "security",
-  "stars": 27
- },
- {
-  "full_name": "debugactiveprocess/MaldocTrace",
-  "date": "2026-12-03",
-  "area": "security",
-  "stars": 27
- },
- {
-  "full_name": "laravel/go",
-  "date": "2026-12-03",
-  "area": "devtools",
-  "stars": 1128
- },
- {
-  "full_name": "welcome-to-the-sunny-side/misa77",
-  "date": "2026-12-03",
-  "area": "devtools",
-  "stars": 278
- },
- {
-  "full_name": "hyscaler/HyScribe",
-  "date": "2026-12-03",
-  "area": "devtools",
-  "stars": 68
- },
- {
-  "full_name": "EveningStudy/verre",
-  "date": "2026-12-03",
-  "area": "devtools",
-  "stars": 61
- },
- {
-  "full_name": "Mayhopar/Starquix",
-  "date": "2026-12-03",
-  "area": "devtools",
-  "stars": 62
- },
- {
-  "full_name": "andrewyng/openworker",
-  "date": "2026-12-04",
-  "area": "ai",
-  "stars": 20214
- },
- {
-  "full_name": "MiniMax-AI/MiniMax-M4",
-  "date": "2026-12-04",
-  "area": "ai",
-  "stars": 809
- },
- {
-  "full_name": "anthropics/formal-math",
-  "date": "2026-12-04",
-  "area": "ai",
-  "stars": 1856
- },
- {
-  "full_name": "TobiasLogic/stratavell",
-  "date": "2026-12-04",
-  "area": "ai",
-  "stars": 89
- },
- {
-  "full_name": "NebuSec/ArtexPot",
-  "date": "2026-12-04",
-  "area": "security",
-  "stars": 720
- },
- {
-  "full_name": "failsafe-security/artex",
-  "date": "2026-12-04",
-  "area": "security",
-  "stars": 1130
- },
- {
-  "full_name": "FzRsLLaSheR/PELens",
-  "date": "2026-12-04",
-  "area": "security",
-  "stars": 31
- },
- {
-  "full_name": "K3ysTr0K3R/HIRIS",
-  "date": "2026-12-04",
-  "area": "security",
-  "stars": 26
- },
- {
-  "full_name": "ProtonLumo/lumo-desktop",
-  "date": "2026-12-04",
-  "area": "security",
-  "stars": 118
- },
- {
-  "full_name": "yc-software/qm",
-  "date": "2026-12-04",
-  "area": "devtools",
-  "stars": 16227
- },
- {
-  "full_name": "thesysdev/openui",
-  "date": "2026-12-04",
-  "area": "devtools",
-  "stars": 16803
- },
- {
-  "full_name": "ravindu644/Droidspaces-OSS",
-  "date": "2026-12-04",
-  "area": "devtools",
-  "stars": 2919
- },
- {
-  "full_name": "dellarb/registreasy",
-  "date": "2026-12-04",
-  "area": "devtools",
-  "stars": 87
- },
- {
-  "full_name": "giovantenne/nixorium",
-  "date": "2026-12-04",
-  "area": "devtools",
-  "stars": 231
- },
- {
-  "full_name": "stablyai/orca",
-  "date": "2026-12-05",
-  "area": "ai",
-  "stars": 157573
- },
- {
-  "full_name": "openai/math",
-  "date": "2026-12-05",
-  "area": "ai",
-  "stars": 18920
- },
- {
-  "full_name": "Niko1221/Strata",
-  "date": "2026-12-05",
-  "area": "ai",
-  "stars": 51548
- },
- {
-  "full_name": "jundot/omlx",
-  "date": "2026-12-05",
-  "area": "ai",
-  "stars": 24336
- },
- {
-  "full_name": "w01fb0ss/PiBot",
-  "date": "2026-12-05",
-  "area": "ai",
-  "stars": 857
- },
- {
-  "full_name": "Infisical/infisical",
-  "date": "2026-12-05",
-  "area": "security",
-  "stars": 31663
- },
- {
-  "full_name": "svespalec/OutsideIn",
-  "date": "2026-12-05",
-  "area": "security",
-  "stars": 85
- },
- {
-  "full_name": "Gathin23/cleanyourtv",
-  "date": "2026-12-05",
-  "area": "security",
-  "stars": 63239
- },
- {
-  "full_name": "therandomsecurityguy/signet",
-  "date": "2026-12-05",
-  "area": "security",
-  "stars": 233
- },
- {
-  "full_name": "Venky7514/Stalker-Search",
-  "date": "2026-12-05",
-  "area": "security",
-  "stars": 129
- },
- {
-  "full_name": "weavon/weavon",
-  "date": "2026-12-05",
-  "area": "devtools",
-  "stars": 517
- },
- {
-  "full_name": "mocasus/unprompted",
-  "date": "2026-12-05",
-  "area": "devtools",
-  "stars": 670
- },
- {
-  "full_name": "brunnojob/ForgeLabs",
-  "date": "2026-12-05",
-  "area": "devtools",
-  "stars": 85
- },
- {
-  "full_name": "parterburn/even-more-gestures",
-  "date": "2026-12-05",
-  "area": "devtools",
-  "stars": 61
- },
- {
-  "full_name": "openai/mcpfs",
-  "date": "2026-12-06",
-  "area": "ai",
-  "stars": 2263
- },
- {
-  "full_name": "google-deepmind/formal-papers",
-  "date": "2026-12-06",
-  "area": "ai",
-  "stars": 648
- },
- {
-  "full_name": "baidu/Unlimited-SVG",
-  "date": "2026-12-06",
-  "area": "ai",
-  "stars": 3223
- },
- {
-  "full_name": "debpalash/VoiceStudio",
-  "date": "2026-12-06",
-  "area": "ai",
-  "stars": 123942
- },
- {
-  "full_name": "haschka/qe",
-  "date": "2026-12-06",
-  "area": "ai",
-  "stars": 21
- },
- {
-  "full_name": "jedisct1/minisign",
-  "date": "2026-12-06",
-  "area": "security",
-  "stars": 2938
- },
- {
-  "full_name": "microtun/microtun-boot",
-  "date": "2026-12-06",
-  "area": "security",
-  "stars": 60
- },
- {
-  "full_name": "DrCintas/quantum-safe",
-  "date": "2026-12-06",
-  "area": "security",
-  "stars": 92
- },
- {
-  "full_name": "Adjureee/mcp-bench",
-  "date": "2026-12-06",
-  "area": "security",
-  "stars": 61
- },
- {
-  "full_name": "kunkundi/crossdesk",
-  "date": "2026-12-06",
-  "area": "devtools",
-  "stars": 11977
- },
- {
-  "full_name": "bts-io/codehawk",
-  "date": "2026-12-06",
-  "area": "devtools",
-  "stars": 60
- },
- {
-  "full_name": "jwuthri-cloud/QuireAi",
-  "date": "2026-12-06",
-  "area": "devtools",
-  "stars": 91
- },
- {
-  "full_name": "sidharthrajaram/walle",
-  "date": "2026-12-06",
-  "area": "devtools",
-  "stars": 231
- },
- {
-  "full_name": "jlruedab/clifr",
-  "date": "2026-12-06",
-  "area": "devtools",
-  "stars": 36
- },
- {
-  "full_name": "magnitudedev/magnitude",
-  "date": "2026-12-07",
-  "area": "ai",
-  "stars": 11149
- },
- {
-  "full_name": "jesdga95/basalt",
-  "date": "2026-12-07",
-  "area": "ai",
-  "stars": 3816
- },
- {
-  "full_name": "NVlabs/nanolize",
-  "date": "2026-12-07",
-  "area": "ai",
-  "stars": 128
- },
- {
-  "full_name": "HKUDS/Game-Anything",
-  "date": "2026-12-07",
-  "area": "ai",
-  "stars": 1773
- },
- {
-  "full_name": "d3xvn/pawn",
-  "date": "2026-12-07",
-  "area": "ai",
-  "stars": 238
- },
- {
-  "full_name": "EspressoSystems/PQSB",
-  "date": "2026-12-07",
-  "area": "security",
-  "stars": 153
- },
- {
-  "full_name": "Keutonim/VulnDog",
-  "date": "2026-12-07",
-  "area": "security",
-  "stars": 46
- },
- {
-  "full_name": "mroyyan/josjis",
-  "date": "2026-12-07",
-  "area": "security",
-  "stars": 84
- },
- {
-  "full_name": "rootfaiyaz/argus",
-  "date": "2026-12-07",
-  "area": "security",
-  "stars": 118
- },
- {
-  "full_name": "flectar/mail",
-  "date": "2026-12-07",
-  "area": "devtools",
-  "stars": 2602
- },
- {
-  "full_name": "tt-a1i/archify",
-  "date": "2026-12-07",
-  "area": "devtools",
-  "stars": 104949
- },
- {
-  "full_name": "boracomet/go-anything",
-  "date": "2026-12-07",
-  "area": "devtools",
-  "stars": 156
- },
- {
-  "full_name": "maam00/fujikit",
-  "date": "2026-12-07",
-  "area": "devtools",
-  "stars": 240
- },
- {
-  "full_name": "boutell/tinydvd",
-  "date": "2026-12-07",
-  "area": "devtools",
-  "stars": 53
- },
- {
-  "full_name": "MiniMax-AI/MFlashKV",
-  "date": "2026-12-08",
-  "area": "ai",
-  "stars": 2183
- },
- {
-  "full_name": "opensetlabs/openset-llm",
-  "date": "2026-12-08",
-  "area": "ai",
-  "stars": 3580
- },
- {
-  "full_name": "dangxingyu/megakernel-zoo",
-  "date": "2026-12-08",
-  "area": "ai",
-  "stars": 72
- },
- {
-  "full_name": "RinDig/icm-architect",
-  "date": "2026-12-08",
-  "area": "ai",
-  "stars": 9682
- },
- {
-  "full_name": "BitterSecurity/Decepticon",
-  "date": "2026-12-08",
-  "area": "security",
-  "stars": 8954
- },
- {
-  "full_name": "lazyalex616/m01-b01-inner",
-  "date": "2026-12-08",
-  "area": "security",
-  "stars": 80
- },
- {
-  "full_name": "Mingo07-dev/Clean_your_phone",
-  "date": "2026-12-08",
-  "area": "security",
-  "stars": 236
- },
- {
-  "full_name": "PelagionRobotics/pelagion-quantum-handshake",
-  "date": "2026-12-08",
-  "area": "security",
-  "stars": 12
- },
- {
-  "full_name": "jackwener/OpenCLI",
-  "date": "2026-12-08",
-  "area": "devtools",
-  "stars": 32582
- },
- {
-  "full_name": "samyfodil/musql",
-  "date": "2026-12-08",
-  "area": "devtools",
-  "stars": 164
- },
- {
-  "full_name": "opsh-dev/opsh",
-  "date": "2026-12-08",
-  "area": "devtools",
-  "stars": 28
- },
- {
-  "full_name": "shiolabs/nami",
-  "date": "2026-12-08",
-  "area": "devtools",
-  "stars": 73
- },
- {
-  "full_name": "matu6968/open-mt7601u-fw",
-  "date": "2026-12-08",
-  "area": "devtools",
-  "stars": 134
- },
- {
-  "full_name": "hindsightai/hindsight",
-  "date": "2026-12-09",
-  "area": "ai",
-  "stars": 66994
- },
- {
-  "full_name": "Asymptote-Labs/agent-beacon",
-  "date": "2026-12-09",
-  "area": "ai",
-  "stars": 4298
- },
- {
-  "full_name": "mksglu/context-mode",
-  "date": "2026-12-09",
-  "area": "ai",
-  "stars": 35244
- },
- {
-  "full_name": "chenwainuo/qwen4_fast",
-  "date": "2026-12-09",
-  "area": "ai",
-  "stars": 89
- },
- {
-  "full_name": "sahenjp/mekiki",
-  "date": "2026-12-09",
-  "area": "security",
-  "stars": 110
- },
- {
-  "full_name": "Artem-Kornilov-pro/firebreak",
-  "date": "2026-12-09",
-  "area": "security",
-  "stars": 29
- },
- {
-  "full_name": "jmmana/sqlguardllm",
-  "date": "2026-12-09",
-  "area": "security",
-  "stars": 26
- },
- {
-  "full_name": "superloglabs/yikes",
-  "date": "2026-12-09",
-  "area": "security",
-  "stars": 3
- },
- {
-  "full_name": "Xrypt-Wallet/Xrypt-Wallet",
-  "date": "2026-12-09",
-  "area": "security",
-  "stars": 152
- },
- {
-  "full_name": "google/anneal",
-  "date": "2026-12-09",
-  "area": "devtools",
-  "stars": 2023
- },
- {
-  "full_name": "cloudflare/cf",
-  "date": "2026-12-09",
-  "area": "devtools",
-  "stars": 1175
- },
- {
-  "full_name": "riseandignite/minimail",
-  "date": "2026-12-09",
-  "area": "devtools",
-  "stars": 55
- },
- {
-  "full_name": "agnogad/ohmyrust",
-  "date": "2026-12-09",
-  "area": "devtools",
-  "stars": 297
- },
- {
-  "full_name": "MiniMax-AI/minimax-code",
-  "date": "2026-12-10",
-  "area": "ai",
-  "stars": 2830
- },
- {
-  "full_name": "langbot-app/LangBot",
-  "date": "2026-12-10",
-  "area": "ai",
-  "stars": 21250
- },
- {
-  "full_name": "facebookresearch/universal-brain",
-  "date": "2026-12-10",
-  "area": "ai",
-  "stars": 930
- },
- {
-  "full_name": "andylizf/open-daytona",
-  "date": "2026-12-10",
-  "area": "ai",
-  "stars": 341
- },
- {
-  "full_name": "dhruvil-codes/airgap",
-  "date": "2026-12-10",
-  "area": "security",
-  "stars": 30
- },
- {
-  "full_name": "DebugDyanmo/skillaudit",
-  "date": "2026-12-10",
-  "area": "security",
-  "stars": 21
- },
- {
-  "full_name": "Voskan/vulncheck",
-  "date": "2026-12-10",
-  "area": "security",
-  "stars": 28
- },
- {
-  "full_name": "DanielSYN/SAFEAI",
-  "date": "2026-12-10",
-  "area": "security",
-  "stars": 123
- },
- {
-  "full_name": "tiann/iDroid",
-  "date": "2026-12-10",
-  "area": "devtools",
-  "stars": 3721
- },
- {
-  "full_name": "zed-industries/gpui",
-  "date": "2026-12-10",
-  "area": "devtools",
-  "stars": 4137
- },
- {
-  "full_name": "goccy/go-linux",
-  "date": "2026-12-10",
-  "area": "devtools",
-  "stars": 340
- },
- {
-  "full_name": "fzakaria/tabc",
-  "date": "2026-12-10",
-  "area": "devtools",
-  "stars": 504
- },
- {
-  "full_name": "laravel/rust",
-  "date": "2026-12-10",
-  "area": "devtools",
-  "stars": 3077
- },
- {
-  "full_name": "DietrichGebert/ponytail",
-  "date": "2026-12-11",
-  "area": "ai",
-  "stars": 208938
- },
- {
-  "full_name": "weave-os/router",
-  "date": "2026-12-11",
-  "area": "ai",
-  "stars": 5882
- },
- {
-  "full_name": "warpdotdev/open-factory-spec",
-  "date": "2026-12-11",
-  "area": "ai",
-  "stars": 450
- },
- {
-  "full_name": "browser-use/ui-harness",
-  "date": "2026-12-11",
-  "area": "ai",
-  "stars": 91
- },
- {
-  "full_name": "Covex-Code/covex-neuron",
-  "date": "2026-12-11",
-  "area": "ai",
-  "stars": 3184
- },
- {
-  "full_name": "cloudflare/security-audit-skill",
-  "date": "2026-12-11",
-  "area": "security",
-  "stars": 84561
- },
- {
-  "full_name": "sai2fast/zword",
-  "date": "2026-12-11",
-  "area": "security",
-  "stars": 2432
- },
- {
-  "full_name": "therandomsecurityguy/aperture",
-  "date": "2026-12-11",
-  "area": "security",
-  "stars": 156
- },
- {
-  "full_name": "4PMs/Tempera-release",
-  "date": "2026-12-11",
-  "area": "security",
-  "stars": 21
- },
- {
-  "full_name": "anomalyco/tear",
-  "date": "2026-12-11",
-  "area": "devtools",
-  "stars": 1293
- },
- {
-  "full_name": "vercel-labs/tui",
-  "date": "2026-12-11",
-  "area": "devtools",
-  "stars": 798
- },
- {
-  "full_name": "xtool-org/xtool",
-  "date": "2026-12-11",
-  "area": "devtools",
-  "stars": 17229
- },
- {
-  "full_name": "seg6/underlay",
-  "date": "2026-12-11",
-  "area": "devtools",
-  "stars": 88
- },
- {
-  "full_name": "Aditya1404Sal/wasmdroid",
-  "date": "2026-12-11",
-  "area": "devtools",
-  "stars": 1285
- },
- {
-  "full_name": "CopilotKit/OpenBot",
-  "date": "2026-12-12",
-  "area": "ai",
-  "stars": 15349
- },
- {
-  "full_name": "charmbracelet/crush",
-  "date": "2026-12-12",
-  "area": "ai",
-  "stars": 29586
- },
- {
-  "full_name": "weightspacelabs/theta",
-  "date": "2026-12-12",
-  "area": "ai",
-  "stars": 691
- },
- {
-  "full_name": "ACE-Music/ACE-Music-V1-Flash",
-  "date": "2026-12-12",
-  "area": "ai",
-  "stars": 894
- },
- {
-  "full_name": "erkamyaman/sleepytoken",
-  "date": "2026-12-12",
-  "area": "ai",
-  "stars": 1017
- },
- {
-  "full_name": "koala73/worldmonitor",
-  "date": "2026-12-12",
-  "area": "security",
-  "stars": 93254
- },
- {
-  "full_name": "Elfonie/TypePatchLLM",
-  "date": "2026-12-12",
-  "area": "security",
-  "stars": 35
- },
- {
-  "full_name": "valeria-org/architectura",
-  "date": "2026-12-12",
-  "area": "security",
-  "stars": 68
- },
- {
-  "full_name": "hurrell87/family-locator",
-  "date": "2026-12-12",
-  "area": "security",
-  "stars": 145
- },
- {
-  "full_name": "jart/cosmopolitan",
-  "date": "2026-12-12",
-  "area": "devtools",
-  "stars": 21669
- },
- {
-  "full_name": "portable-markdown/pmd-rs",
-  "date": "2026-12-12",
-  "area": "devtools",
-  "stars": 127
- },
- {
-  "full_name": "papapitufo/atlas",
-  "date": "2026-12-12",
-  "area": "devtools",
-  "stars": 641
- },
- {
-  "full_name": "michidk/sidebyside",
-  "date": "2026-12-12",
-  "area": "devtools",
-  "stars": 182
- },
- {
-  "full_name": "embeddedci-com/pcb-router",
-  "date": "2026-12-12",
-  "area": "devtools",
-  "stars": 67
- },
- {
-  "full_name": "AlexsJones/llmfit",
-  "date": "2026-12-13",
-  "area": "ai",
-  "stars": 40026
- },
- {
-  "full_name": "Generated-Computers/GCPU",
-  "date": "2026-12-13",
-  "area": "ai",
-  "stars": 125
- },
- {
-  "full_name": "shengshu-ai/Vidu-S3",
-  "date": "2026-12-13",
-  "area": "ai",
-  "stars": 1579
- },
- {
-  "full_name": "seeARMS/keystone",
-  "date": "2026-12-13",
-  "area": "ai",
-  "stars": 1484
- },
- {
-  "full_name": "safe-c-project/safe-c",
-  "date": "2026-12-13",
-  "area": "security",
-  "stars": 452
- },
- {
-  "full_name": "Azzurriii/egron",
-  "date": "2026-12-13",
-  "area": "security",
-  "stars": 227
- },
- {
-  "full_name": "Exploit-Garbage/Plumb",
-  "date": "2026-12-13",
-  "area": "security",
-  "stars": 168
- },
- {
-  "full_name": "Falknat/VoxAuth",
-  "date": "2026-12-13",
-  "area": "security",
-  "stars": 177
- },
- {
-  "full_name": "plainprince/pwb",
-  "date": "2026-12-13",
-  "area": "security",
-  "stars": 156
- },
- {
-  "full_name": "rokartur/rscode",
-  "date": "2026-12-13",
-  "area": "devtools",
-  "stars": 3087
- },
- {
-  "full_name": "marselnenaj/tachyon",
-  "date": "2026-12-13",
-  "area": "devtools",
-  "stars": 374
- },
- {
-  "full_name": "LewisOrton/tailremote",
-  "date": "2026-12-13",
-  "area": "devtools",
-  "stars": 785
- },
- {
-  "full_name": "DominikScholz/walzer",
-  "date": "2026-12-13",
-  "area": "devtools",
-  "stars": 772
- },
- {
-  "full_name": "heygen-com/hyperframes",
-  "date": "2026-12-14",
-  "area": "AI",
-  "stars": 102923
- },
- {
-  "full_name": "anomalyco/baku",
-  "date": "2026-12-14",
-  "area": "AI",
-  "stars": 550
- },
- {
-  "full_name": "gogoymh/ontology-anything",
-  "date": "2026-12-14",
-  "area": "AI",
-  "stars": 603
- },
- {
-  "full_name": "HyunSeob/droidpod",
-  "date": "2026-12-14",
-  "area": "AI",
-  "stars": 234
- },
- {
-  "full_name": "KeygraphHQ/shannon",
-  "date": "2026-12-14",
-  "area": "security",
-  "stars": 53818
- },
- {
-  "full_name": "Seren0721/Biaz",
-  "date": "2026-12-14",
-  "area": "security",
-  "stars": 225
- },
- {
-  "full_name": "N0b1e6/Ncode",
-  "date": "2026-12-14",
-  "area": "security",
-  "stars": 63
- },
- {
-  "full_name": "dkssudgo112/dynamic-immunity",
-  "date": "2026-12-14",
-  "area": "security",
-  "stars": 51
- },
- {
-  "full_name": "TheRohit/lookout",
-  "date": "2026-12-14",
-  "area": "security",
-  "stars": 111
- },
- {
-  "full_name": "stefanpenner/git-mq",
-  "date": "2026-12-14",
-  "area": "devtools",
-  "stars": 127
- },
- {
-  "full_name": "0xff-ai/ael",
-  "date": "2026-12-14",
-  "area": "devtools",
-  "stars": 323
- },
- {
-  "full_name": "pirateface/pirateface_cli",
-  "date": "2026-12-14",
-  "area": "devtools",
-  "stars": 146
- },
- {
-  "full_name": "kongweiguang/nndesk",
-  "date": "2026-12-14",
-  "area": "devtools",
-  "stars": 87
- },
- {
-  "full_name": "gradiated/grad",
-  "date": "2026-12-15",
-  "area": "ai",
-  "stars": 872
- },
- {
-  "full_name": "NousResearch/hermes-agent",
-  "date": "2026-12-15",
-  "area": "ai",
-  "stars": 272694,
-  "note": "old repo; Trending +676/+671 two nights"
- },
- {
-  "full_name": "SakanaAI/SakanaCode",
-  "date": "2026-12-15",
-  "area": "ai",
-  "stars": 92
- },
- {
-  "full_name": "inspatio/InSpatio-R2S2R",
-  "date": "2026-12-15",
-  "area": "ai",
-  "stars": 120
- },
- {
-  "full_name": "skillland-io/skill-validator",
-  "date": "2026-12-15",
-  "area": "ai",
-  "stars": 53
- },
- {
-  "full_name": "ds-kimi/keytremor",
-  "date": "2026-12-15",
-  "area": "security",
-  "stars": 380
- },
- {
-  "full_name": "ylove/git-bouncer",
-  "date": "2026-12-15",
-  "area": "security",
-  "stars": 28
- },
- {
-  "full_name": "xydac/pqsniff",
-  "date": "2026-12-15",
-  "area": "security",
-  "stars": 24
- },
- {
-  "full_name": "LIME1Star/Malhound",
-  "date": "2026-12-15",
-  "area": "security",
-  "stars": 29
- },
- {
-  "full_name": "longbridge/gpui-kit",
-  "date": "2026-12-15",
-  "area": "devtools",
-  "stars": 22910,
-  "note": "major release v1.0.0 (2024 repo)"
- },
- {
-  "full_name": "danieldaeschle/rusty-teams",
-  "date": "2026-12-15",
-  "area": "devtools",
-  "stars": 1517
- },
- {
-  "full_name": "JJordan0C/owlr-ai",
-  "date": "2026-12-15",
-  "area": "devtools",
-  "stars": 477
- },
- {
-  "full_name": "gnawbit/tabretake",
-  "date": "2026-12-15",
-  "area": "devtools",
-  "stars": 145
- },
- {
-  "full_name": "rafaelfranca/rails-formal",
-  "date": "2026-12-15",
-  "area": "devtools",
-  "stars": 81
- }
+  {
+    "full_name": "n8n-io/nod",
+    "date": "2026-11-29",
+    "area": "ai"
+  },
+  {
+    "full_name": "alesha-pro/llm.asm",
+    "date": "2026-11-29",
+    "area": "ai"
+  },
+  {
+    "full_name": "google-labs-code/stitch-skills",
+    "date": "2026-11-29",
+    "area": "ai"
+  },
+  {
+    "full_name": "backnotprop/plannotator",
+    "date": "2026-11-29",
+    "area": "ai"
+  },
+  {
+    "full_name": "mvanhorn/last30days-skill",
+    "date": "2026-11-29",
+    "area": "ai"
+  },
+  {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "date": "2026-11-29",
+    "area": "security"
+  },
+  {
+    "full_name": "BaaRai/ARTEX",
+    "date": "2026-11-29",
+    "area": "security"
+  },
+  {
+    "full_name": "gary23w/f-ck_data_brokers",
+    "date": "2026-11-29",
+    "area": "security"
+  },
+  {
+    "full_name": "ThreatDefence/agentic-attack-detections",
+    "date": "2026-11-29",
+    "area": "security"
+  },
+  {
+    "full_name": "erkamyaman/safe-anything",
+    "date": "2026-11-29",
+    "area": "security"
+  },
+  {
+    "full_name": "GoogleChrome/modern-web-guidance-src",
+    "date": "2026-11-29",
+    "area": "devtools"
+  },
+  {
+    "full_name": "alibaba/open-code-review",
+    "date": "2026-11-29",
+    "area": "devtools"
+  },
+  {
+    "full_name": "EL4CTEO/fast-anything",
+    "date": "2026-11-29",
+    "area": "devtools"
+  },
+  {
+    "full_name": "mjmirza/app-store-compliance",
+    "date": "2026-11-29",
+    "area": "devtools"
+  },
+  {
+    "full_name": "meta/astryx",
+    "date": "2026-11-29",
+    "area": "devtools"
+  },
+  {
+    "full_name": "HKUDS/CLI-Anything",
+    "date": "2026-11-29",
+    "area": "ai",
+    "stars": 67892
+  },
+  {
+    "full_name": "cursor/plugins",
+    "date": "2026-11-29",
+    "area": "ai",
+    "stars": 20279
+  },
+  {
+    "full_name": "ag-ui-protocol/ag-ui",
+    "date": "2026-11-29",
+    "area": "ai",
+    "stars": 22125
+  },
+  {
+    "full_name": "sous-labs/songe",
+    "date": "2026-11-29",
+    "area": "ai",
+    "stars": 1031
+  },
+  {
+    "full_name": "jingyaogong/minimind",
+    "date": "2026-11-29",
+    "area": "ai",
+    "stars": 72796
+  },
+  {
+    "full_name": "vulnix0x4/a-better-antivirus",
+    "date": "2026-11-29",
+    "area": "security",
+    "stars": 313
+  },
+  {
+    "full_name": "RobustaStudio/semsec",
+    "date": "2026-11-29",
+    "area": "security",
+    "stars": 169
+  },
+  {
+    "full_name": "CybeDefend/cybedefend",
+    "date": "2026-11-29",
+    "area": "security",
+    "stars": 164
+  },
+  {
+    "full_name": "BenTheCyberOne/Copperhound",
+    "date": "2026-11-29",
+    "area": "security",
+    "stars": 70
+  },
+  {
+    "full_name": "ybblab/Jiumi",
+    "date": "2026-11-29",
+    "area": "security",
+    "stars": 1853
+  },
+  {
+    "full_name": "cathrynlavery/diagram-design",
+    "date": "2026-11-29",
+    "area": "devtools",
+    "stars": 75235
+  },
+  {
+    "full_name": "kajisho5/ffmpeg-skill",
+    "date": "2026-11-29",
+    "area": "devtools",
+    "stars": 12493
+  },
+  {
+    "full_name": "EL4CTEO/shrink-anything",
+    "date": "2026-11-29",
+    "area": "devtools",
+    "stars": 433
+  },
+  {
+    "full_name": "Tracer-Cloud/opensre",
+    "date": "2026-11-29",
+    "area": "devtools",
+    "stars": 16562
+  },
+  {
+    "full_name": "ChromeDevTools/chrome-devtools-mcp",
+    "date": "2026-11-29",
+    "area": "devtools",
+    "stars": 59780
+  },
+  {
+    "full_name": "nexu-io/opengame",
+    "date": "2026-11-30",
+    "area": "ai",
+    "stars": 3993
+  },
+  {
+    "full_name": "JimLiu/open-artifact",
+    "date": "2026-11-30",
+    "area": "ai",
+    "stars": 831
+  },
+  {
+    "full_name": "CodeGeek04/agent-desktop-fleet",
+    "date": "2026-11-30",
+    "area": "ai",
+    "stars": 219
+  },
+  {
+    "full_name": "zhouxiaoka/autoclip",
+    "date": "2026-11-30",
+    "area": "ai",
+    "stars": 19181
+  },
+  {
+    "full_name": "DeadInternetStudios/100x-engineer-skill",
+    "date": "2026-11-30",
+    "area": "ai",
+    "stars": 2674
+  },
+  {
+    "full_name": "Root0ne/gguf-radar",
+    "date": "2026-11-30",
+    "area": "security",
+    "stars": 478
+  },
+  {
+    "full_name": "alibaba/open-guardrail",
+    "date": "2026-11-30",
+    "area": "security",
+    "stars": 88
+  },
+  {
+    "full_name": "onlyreadai/onlyread",
+    "date": "2026-11-30",
+    "area": "security",
+    "stars": 106
+  },
+  {
+    "full_name": "njuj/unmask",
+    "date": "2026-11-30",
+    "area": "security",
+    "stars": 122
+  },
+  {
+    "full_name": "tracebit-com/turingpot",
+    "date": "2026-11-30",
+    "area": "security",
+    "stars": 55
+  },
+  {
+    "full_name": "itsthecsguy/ratchet",
+    "date": "2026-11-30",
+    "area": "devtools",
+    "stars": 155
+  },
+  {
+    "full_name": "koorchik/swarmy",
+    "date": "2026-11-30",
+    "area": "devtools",
+    "stars": 102
+  },
+  {
+    "full_name": "clipy-recorder/clipy",
+    "date": "2026-11-30",
+    "area": "devtools",
+    "stars": 1627
+  },
+  {
+    "full_name": "AlexSergey/fresher",
+    "date": "2026-11-30",
+    "area": "devtools",
+    "stars": 482
+  },
+  {
+    "full_name": "enwove/flyx",
+    "date": "2026-12-01",
+    "area": "ai",
+    "stars": 211
+  },
+  {
+    "full_name": "sherwinvishesh/clara",
+    "date": "2026-12-01",
+    "area": "ai",
+    "stars": 396
+  },
+  {
+    "full_name": "erkamyaman/rea-games",
+    "date": "2026-12-01",
+    "area": "ai",
+    "stars": 617
+  },
+  {
+    "full_name": "langchain-samples/Persistent-Agent",
+    "date": "2026-12-01",
+    "area": "ai",
+    "stars": 195
+  },
+  {
+    "full_name": "agivanttechnologies/SlopSquatShield",
+    "date": "2026-12-01",
+    "area": "security",
+    "stars": 84
+  },
+  {
+    "full_name": "pktq/lasik",
+    "date": "2026-12-01",
+    "area": "security",
+    "stars": 164
+  },
+  {
+    "full_name": "MotherSphere/NIKKE-Launcher-Check",
+    "date": "2026-12-01",
+    "area": "security",
+    "stars": 119
+  },
+  {
+    "full_name": "agenticslabs-xyz/lurensic",
+    "date": "2026-12-01",
+    "area": "security",
+    "stars": 49
+  },
+  {
+    "full_name": "baseguard/hangar",
+    "date": "2026-12-01",
+    "area": "security",
+    "stars": 114
+  },
+  {
+    "full_name": "QuixiAI/nvdriver",
+    "date": "2026-12-01",
+    "area": "devtools",
+    "stars": 2808
+  },
+  {
+    "full_name": "dwisiswant0/git-coworktree",
+    "date": "2026-12-01",
+    "area": "devtools",
+    "stars": 118
+  },
+  {
+    "full_name": "beautifulrem/tdl-next",
+    "date": "2026-12-01",
+    "area": "devtools",
+    "stars": 1416
+  },
+  {
+    "full_name": "KIvanow/sessionly",
+    "date": "2026-12-01",
+    "area": "devtools",
+    "stars": 189
+  },
+  {
+    "full_name": "XiaoYouChR/Ghost-Downloader-3",
+    "date": "2026-12-01",
+    "area": "devtools",
+    "stars": 22470
+  },
+  {
+    "full_name": "TIGER-AI-Lab/WebsiteBench",
+    "date": "2026-12-02",
+    "area": "ai",
+    "stars": 898
+  },
+  {
+    "full_name": "dualverse-ai/pocketrl",
+    "date": "2026-12-02",
+    "area": "ai",
+    "stars": 104
+  },
+  {
+    "full_name": "narmi924/slipwing",
+    "date": "2026-12-02",
+    "area": "ai",
+    "stars": 106
+  },
+  {
+    "full_name": "5m0k3/cache-maxxing",
+    "date": "2026-12-02",
+    "area": "ai",
+    "stars": 99
+  },
+  {
+    "full_name": "capture0x/redwitness",
+    "date": "2026-12-02",
+    "area": "security",
+    "stars": 80
+  },
+  {
+    "full_name": "ParityLock/VoidBox",
+    "date": "2026-12-02",
+    "area": "security",
+    "stars": 48
+  },
+  {
+    "full_name": "tiwe0/runidbg",
+    "date": "2026-12-02",
+    "area": "security",
+    "stars": 117
+  },
+  {
+    "full_name": "Huai-Tian/sealing-wax",
+    "date": "2026-12-02",
+    "area": "security",
+    "stars": 96
+  },
+  {
+    "full_name": "Chen-Yu-Qing2005/tuomin",
+    "date": "2026-12-02",
+    "area": "security",
+    "stars": 128
+  },
+  {
+    "full_name": "astral-sh/ty",
+    "date": "2026-12-02",
+    "area": "devtools",
+    "stars": 20370
+  },
+  {
+    "full_name": "Spilveru/mergeon",
+    "date": "2026-12-02",
+    "area": "devtools",
+    "stars": 71
+  },
+  {
+    "full_name": "usejog/joggernaut",
+    "date": "2026-12-02",
+    "area": "devtools",
+    "stars": 74
+  },
+  {
+    "full_name": "globalmpc/vibe-breakpoint",
+    "date": "2026-12-02",
+    "area": "devtools",
+    "stars": 61
+  },
+  {
+    "full_name": "Licoy/huncrow",
+    "date": "2026-12-02",
+    "area": "devtools",
+    "stars": 96
+  },
+  {
+    "full_name": "wrong-nebula/forma",
+    "date": "2026-12-03",
+    "area": "ai",
+    "stars": 3184
+  },
+  {
+    "full_name": "zellige-ai/basinkv",
+    "date": "2026-12-03",
+    "area": "ai",
+    "stars": 162
+  },
+  {
+    "full_name": "bluesky-social/diderot",
+    "date": "2026-12-03",
+    "area": "ai",
+    "stars": 63
+  },
+  {
+    "full_name": "NandhaKishorM/sthiti",
+    "date": "2026-12-03",
+    "area": "ai",
+    "stars": 109
+  },
+  {
+    "full_name": "tornikeo/declaude",
+    "date": "2026-12-03",
+    "area": "security",
+    "stars": 74
+  },
+  {
+    "full_name": "Raven-Gt/ai-agent-attack-signatures",
+    "date": "2026-12-03",
+    "area": "security",
+    "stars": 45
+  },
+  {
+    "full_name": "inwpu/shadownet-benchmark",
+    "date": "2026-12-03",
+    "area": "security",
+    "stars": 41
+  },
+  {
+    "full_name": "Karib0u/binfera",
+    "date": "2026-12-03",
+    "area": "security",
+    "stars": 27
+  },
+  {
+    "full_name": "debugactiveprocess/MaldocTrace",
+    "date": "2026-12-03",
+    "area": "security",
+    "stars": 27
+  },
+  {
+    "full_name": "laravel/go",
+    "date": "2026-12-03",
+    "area": "devtools",
+    "stars": 1128
+  },
+  {
+    "full_name": "welcome-to-the-sunny-side/misa77",
+    "date": "2026-12-03",
+    "area": "devtools",
+    "stars": 278
+  },
+  {
+    "full_name": "hyscaler/HyScribe",
+    "date": "2026-12-03",
+    "area": "devtools",
+    "stars": 68
+  },
+  {
+    "full_name": "EveningStudy/verre",
+    "date": "2026-12-03",
+    "area": "devtools",
+    "stars": 61
+  },
+  {
+    "full_name": "Mayhopar/Starquix",
+    "date": "2026-12-03",
+    "area": "devtools",
+    "stars": 62
+  },
+  {
+    "full_name": "andrewyng/openworker",
+    "date": "2026-12-04",
+    "area": "ai",
+    "stars": 20214
+  },
+  {
+    "full_name": "MiniMax-AI/MiniMax-M4",
+    "date": "2026-12-04",
+    "area": "ai",
+    "stars": 809
+  },
+  {
+    "full_name": "anthropics/formal-math",
+    "date": "2026-12-04",
+    "area": "ai",
+    "stars": 1856
+  },
+  {
+    "full_name": "TobiasLogic/stratavell",
+    "date": "2026-12-04",
+    "area": "ai",
+    "stars": 89
+  },
+  {
+    "full_name": "NebuSec/ArtexPot",
+    "date": "2026-12-04",
+    "area": "security",
+    "stars": 720
+  },
+  {
+    "full_name": "failsafe-security/artex",
+    "date": "2026-12-04",
+    "area": "security",
+    "stars": 1130
+  },
+  {
+    "full_name": "FzRsLLaSheR/PELens",
+    "date": "2026-12-04",
+    "area": "security",
+    "stars": 31
+  },
+  {
+    "full_name": "K3ysTr0K3R/HIRIS",
+    "date": "2026-12-04",
+    "area": "security",
+    "stars": 26
+  },
+  {
+    "full_name": "ProtonLumo/lumo-desktop",
+    "date": "2026-12-04",
+    "area": "security",
+    "stars": 118
+  },
+  {
+    "full_name": "yc-software/qm",
+    "date": "2026-12-04",
+    "area": "devtools",
+    "stars": 16227
+  },
+  {
+    "full_name": "thesysdev/openui",
+    "date": "2026-12-04",
+    "area": "devtools",
+    "stars": 16803
+  },
+  {
+    "full_name": "ravindu644/Droidspaces-OSS",
+    "date": "2026-12-04",
+    "area": "devtools",
+    "stars": 2919
+  },
+  {
+    "full_name": "dellarb/registreasy",
+    "date": "2026-12-04",
+    "area": "devtools",
+    "stars": 87
+  },
+  {
+    "full_name": "giovantenne/nixorium",
+    "date": "2026-12-04",
+    "area": "devtools",
+    "stars": 231
+  },
+  {
+    "full_name": "stablyai/orca",
+    "date": "2026-12-05",
+    "area": "ai",
+    "stars": 157573
+  },
+  {
+    "full_name": "openai/math",
+    "date": "2026-12-05",
+    "area": "ai",
+    "stars": 18920
+  },
+  {
+    "full_name": "Niko1221/Strata",
+    "date": "2026-12-05",
+    "area": "ai",
+    "stars": 51548
+  },
+  {
+    "full_name": "jundot/omlx",
+    "date": "2026-12-05",
+    "area": "ai",
+    "stars": 24336
+  },
+  {
+    "full_name": "w01fb0ss/PiBot",
+    "date": "2026-12-05",
+    "area": "ai",
+    "stars": 857
+  },
+  {
+    "full_name": "Infisical/infisical",
+    "date": "2026-12-05",
+    "area": "security",
+    "stars": 31663
+  },
+  {
+    "full_name": "svespalec/OutsideIn",
+    "date": "2026-12-05",
+    "area": "security",
+    "stars": 85
+  },
+  {
+    "full_name": "Gathin23/cleanyourtv",
+    "date": "2026-12-05",
+    "area": "security",
+    "stars": 63239
+  },
+  {
+    "full_name": "therandomsecurityguy/signet",
+    "date": "2026-12-05",
+    "area": "security",
+    "stars": 233
+  },
+  {
+    "full_name": "Venky7514/Stalker-Search",
+    "date": "2026-12-05",
+    "area": "security",
+    "stars": 129
+  },
+  {
+    "full_name": "weavon/weavon",
+    "date": "2026-12-05",
+    "area": "devtools",
+    "stars": 517
+  },
+  {
+    "full_name": "mocasus/unprompted",
+    "date": "2026-12-05",
+    "area": "devtools",
+    "stars": 670
+  },
+  {
+    "full_name": "brunnojob/ForgeLabs",
+    "date": "2026-12-05",
+    "area": "devtools",
+    "stars": 85
+  },
+  {
+    "full_name": "parterburn/even-more-gestures",
+    "date": "2026-12-05",
+    "area": "devtools",
+    "stars": 61
+  },
+  {
+    "full_name": "openai/mcpfs",
+    "date": "2026-12-06",
+    "area": "ai",
+    "stars": 2263
+  },
+  {
+    "full_name": "google-deepmind/formal-papers",
+    "date": "2026-12-06",
+    "area": "ai",
+    "stars": 648
+  },
+  {
+    "full_name": "baidu/Unlimited-SVG",
+    "date": "2026-12-06",
+    "area": "ai",
+    "stars": 3223
+  },
+  {
+    "full_name": "debpalash/VoiceStudio",
+    "date": "2026-12-06",
+    "area": "ai",
+    "stars": 123942
+  },
+  {
+    "full_name": "haschka/qe",
+    "date": "2026-12-06",
+    "area": "ai",
+    "stars": 21
+  },
+  {
+    "full_name": "jedisct1/minisign",
+    "date": "2026-12-06",
+    "area": "security",
+    "stars": 2938
+  },
+  {
+    "full_name": "microtun/microtun-boot",
+    "date": "2026-12-06",
+    "area": "security",
+    "stars": 60
+  },
+  {
+    "full_name": "DrCintas/quantum-safe",
+    "date": "2026-12-06",
+    "area": "security",
+    "stars": 92
+  },
+  {
+    "full_name": "Adjureee/mcp-bench",
+    "date": "2026-12-06",
+    "area": "security",
+    "stars": 61
+  },
+  {
+    "full_name": "kunkundi/crossdesk",
+    "date": "2026-12-06",
+    "area": "devtools",
+    "stars": 11977
+  },
+  {
+    "full_name": "bts-io/codehawk",
+    "date": "2026-12-06",
+    "area": "devtools",
+    "stars": 60
+  },
+  {
+    "full_name": "jwuthri-cloud/QuireAi",
+    "date": "2026-12-06",
+    "area": "devtools",
+    "stars": 91
+  },
+  {
+    "full_name": "sidharthrajaram/walle",
+    "date": "2026-12-06",
+    "area": "devtools",
+    "stars": 231
+  },
+  {
+    "full_name": "jlruedab/clifr",
+    "date": "2026-12-06",
+    "area": "devtools",
+    "stars": 36
+  },
+  {
+    "full_name": "magnitudedev/magnitude",
+    "date": "2026-12-07",
+    "area": "ai",
+    "stars": 11149
+  },
+  {
+    "full_name": "jesdga95/basalt",
+    "date": "2026-12-07",
+    "area": "ai",
+    "stars": 3816
+  },
+  {
+    "full_name": "NVlabs/nanolize",
+    "date": "2026-12-07",
+    "area": "ai",
+    "stars": 128
+  },
+  {
+    "full_name": "HKUDS/Game-Anything",
+    "date": "2026-12-07",
+    "area": "ai",
+    "stars": 1773
+  },
+  {
+    "full_name": "d3xvn/pawn",
+    "date": "2026-12-07",
+    "area": "ai",
+    "stars": 238
+  },
+  {
+    "full_name": "EspressoSystems/PQSB",
+    "date": "2026-12-07",
+    "area": "security",
+    "stars": 153
+  },
+  {
+    "full_name": "Keutonim/VulnDog",
+    "date": "2026-12-07",
+    "area": "security",
+    "stars": 46
+  },
+  {
+    "full_name": "mroyyan/josjis",
+    "date": "2026-12-07",
+    "area": "security",
+    "stars": 84
+  },
+  {
+    "full_name": "rootfaiyaz/argus",
+    "date": "2026-12-07",
+    "area": "security",
+    "stars": 118
+  },
+  {
+    "full_name": "flectar/mail",
+    "date": "2026-12-07",
+    "area": "devtools",
+    "stars": 2602
+  },
+  {
+    "full_name": "tt-a1i/archify",
+    "date": "2026-12-07",
+    "area": "devtools",
+    "stars": 104949
+  },
+  {
+    "full_name": "boracomet/go-anything",
+    "date": "2026-12-07",
+    "area": "devtools",
+    "stars": 156
+  },
+  {
+    "full_name": "maam00/fujikit",
+    "date": "2026-12-07",
+    "area": "devtools",
+    "stars": 240
+  },
+  {
+    "full_name": "boutell/tinydvd",
+    "date": "2026-12-07",
+    "area": "devtools",
+    "stars": 53
+  },
+  {
+    "full_name": "MiniMax-AI/MFlashKV",
+    "date": "2026-12-08",
+    "area": "ai",
+    "stars": 2183
+  },
+  {
+    "full_name": "opensetlabs/openset-llm",
+    "date": "2026-12-08",
+    "area": "ai",
+    "stars": 3580
+  },
+  {
+    "full_name": "dangxingyu/megakernel-zoo",
+    "date": "2026-12-08",
+    "area": "ai",
+    "stars": 72
+  },
+  {
+    "full_name": "RinDig/icm-architect",
+    "date": "2026-12-08",
+    "area": "ai",
+    "stars": 9682
+  },
+  {
+    "full_name": "BitterSecurity/Decepticon",
+    "date": "2026-12-08",
+    "area": "security",
+    "stars": 8954
+  },
+  {
+    "full_name": "lazyalex616/m01-b01-inner",
+    "date": "2026-12-08",
+    "area": "security",
+    "stars": 80
+  },
+  {
+    "full_name": "Mingo07-dev/Clean_your_phone",
+    "date": "2026-12-08",
+    "area": "security",
+    "stars": 236
+  },
+  {
+    "full_name": "PelagionRobotics/pelagion-quantum-handshake",
+    "date": "2026-12-08",
+    "area": "security",
+    "stars": 12
+  },
+  {
+    "full_name": "jackwener/OpenCLI",
+    "date": "2026-12-08",
+    "area": "devtools",
+    "stars": 32582
+  },
+  {
+    "full_name": "samyfodil/musql",
+    "date": "2026-12-08",
+    "area": "devtools",
+    "stars": 164
+  },
+  {
+    "full_name": "opsh-dev/opsh",
+    "date": "2026-12-08",
+    "area": "devtools",
+    "stars": 28
+  },
+  {
+    "full_name": "shiolabs/nami",
+    "date": "2026-12-08",
+    "area": "devtools",
+    "stars": 73
+  },
+  {
+    "full_name": "matu6968/open-mt7601u-fw",
+    "date": "2026-12-08",
+    "area": "devtools",
+    "stars": 134
+  },
+  {
+    "full_name": "hindsightai/hindsight",
+    "date": "2026-12-09",
+    "area": "ai",
+    "stars": 66994
+  },
+  {
+    "full_name": "Asymptote-Labs/agent-beacon",
+    "date": "2026-12-09",
+    "area": "ai",
+    "stars": 4298
+  },
+  {
+    "full_name": "mksglu/context-mode",
+    "date": "2026-12-09",
+    "area": "ai",
+    "stars": 35244
+  },
+  {
+    "full_name": "chenwainuo/qwen4_fast",
+    "date": "2026-12-09",
+    "area": "ai",
+    "stars": 89
+  },
+  {
+    "full_name": "sahenjp/mekiki",
+    "date": "2026-12-09",
+    "area": "security",
+    "stars": 110
+  },
+  {
+    "full_name": "Artem-Kornilov-pro/firebreak",
+    "date": "2026-12-09",
+    "area": "security",
+    "stars": 29
+  },
+  {
+    "full_name": "jmmana/sqlguardllm",
+    "date": "2026-12-09",
+    "area": "security",
+    "stars": 26
+  },
+  {
+    "full_name": "superloglabs/yikes",
+    "date": "2026-12-09",
+    "area": "security",
+    "stars": 3
+  },
+  {
+    "full_name": "Xrypt-Wallet/Xrypt-Wallet",
+    "date": "2026-12-09",
+    "area": "security",
+    "stars": 152
+  },
+  {
+    "full_name": "google/anneal",
+    "date": "2026-12-09",
+    "area": "devtools",
+    "stars": 2023
+  },
+  {
+    "full_name": "cloudflare/cf",
+    "date": "2026-12-09",
+    "area": "devtools",
+    "stars": 1175
+  },
+  {
+    "full_name": "riseandignite/minimail",
+    "date": "2026-12-09",
+    "area": "devtools",
+    "stars": 55
+  },
+  {
+    "full_name": "agnogad/ohmyrust",
+    "date": "2026-12-09",
+    "area": "devtools",
+    "stars": 297
+  },
+  {
+    "full_name": "MiniMax-AI/minimax-code",
+    "date": "2026-12-10",
+    "area": "ai",
+    "stars": 2830
+  },
+  {
+    "full_name": "langbot-app/LangBot",
+    "date": "2026-12-10",
+    "area": "ai",
+    "stars": 21250
+  },
+  {
+    "full_name": "facebookresearch/universal-brain",
+    "date": "2026-12-10",
+    "area": "ai",
+    "stars": 930
+  },
+  {
+    "full_name": "andylizf/open-daytona",
+    "date": "2026-12-10",
+    "area": "ai",
+    "stars": 341
+  },
+  {
+    "full_name": "dhruvil-codes/airgap",
+    "date": "2026-12-10",
+    "area": "security",
+    "stars": 30
+  },
+  {
+    "full_name": "DebugDyanmo/skillaudit",
+    "date": "2026-12-10",
+    "area": "security",
+    "stars": 21
+  },
+  {
+    "full_name": "Voskan/vulncheck",
+    "date": "2026-12-10",
+    "area": "security",
+    "stars": 28
+  },
+  {
+    "full_name": "DanielSYN/SAFEAI",
+    "date": "2026-12-10",
+    "area": "security",
+    "stars": 123
+  },
+  {
+    "full_name": "tiann/iDroid",
+    "date": "2026-12-10",
+    "area": "devtools",
+    "stars": 3721
+  },
+  {
+    "full_name": "zed-industries/gpui",
+    "date": "2026-12-10",
+    "area": "devtools",
+    "stars": 4137
+  },
+  {
+    "full_name": "goccy/go-linux",
+    "date": "2026-12-10",
+    "area": "devtools",
+    "stars": 340
+  },
+  {
+    "full_name": "fzakaria/tabc",
+    "date": "2026-12-10",
+    "area": "devtools",
+    "stars": 504
+  },
+  {
+    "full_name": "laravel/rust",
+    "date": "2026-12-10",
+    "area": "devtools",
+    "stars": 3077
+  },
+  {
+    "full_name": "DietrichGebert/ponytail",
+    "date": "2026-12-11",
+    "area": "ai",
+    "stars": 208938
+  },
+  {
+    "full_name": "weave-os/router",
+    "date": "2026-12-11",
+    "area": "ai",
+    "stars": 5882
+  },
+  {
+    "full_name": "warpdotdev/open-factory-spec",
+    "date": "2026-12-11",
+    "area": "ai",
+    "stars": 450
+  },
+  {
+    "full_name": "browser-use/ui-harness",
+    "date": "2026-12-11",
+    "area": "ai",
+    "stars": 91
+  },
+  {
+    "full_name": "Covex-Code/covex-neuron",
+    "date": "2026-12-11",
+    "area": "ai",
+    "stars": 3184
+  },
+  {
+    "full_name": "cloudflare/security-audit-skill",
+    "date": "2026-12-11",
+    "area": "security",
+    "stars": 84561
+  },
+  {
+    "full_name": "sai2fast/zword",
+    "date": "2026-12-11",
+    "area": "security",
+    "stars": 2432
+  },
+  {
+    "full_name": "therandomsecurityguy/aperture",
+    "date": "2026-12-11",
+    "area": "security",
+    "stars": 156
+  },
+  {
+    "full_name": "4PMs/Tempera-release",
+    "date": "2026-12-11",
+    "area": "security",
+    "stars": 21
+  },
+  {
+    "full_name": "anomalyco/tear",
+    "date": "2026-12-11",
+    "area": "devtools",
+    "stars": 1293
+  },
+  {
+    "full_name": "vercel-labs/tui",
+    "date": "2026-12-11",
+    "area": "devtools",
+    "stars": 798
+  },
+  {
+    "full_name": "xtool-org/xtool",
+    "date": "2026-12-11",
+    "area": "devtools",
+    "stars": 17229
+  },
+  {
+    "full_name": "seg6/underlay",
+    "date": "2026-12-11",
+    "area": "devtools",
+    "stars": 88
+  },
+  {
+    "full_name": "Aditya1404Sal/wasmdroid",
+    "date": "2026-12-11",
+    "area": "devtools",
+    "stars": 1285
+  },
+  {
+    "full_name": "CopilotKit/OpenBot",
+    "date": "2026-12-12",
+    "area": "ai",
+    "stars": 15349
+  },
+  {
+    "full_name": "charmbracelet/crush",
+    "date": "2026-12-12",
+    "area": "ai",
+    "stars": 29586
+  },
+  {
+    "full_name": "weightspacelabs/theta",
+    "date": "2026-12-12",
+    "area": "ai",
+    "stars": 691
+  },
+  {
+    "full_name": "ACE-Music/ACE-Music-V1-Flash",
+    "date": "2026-12-12",
+    "area": "ai",
+    "stars": 894
+  },
+  {
+    "full_name": "erkamyaman/sleepytoken",
+    "date": "2026-12-12",
+    "area": "ai",
+    "stars": 1017
+  },
+  {
+    "full_name": "koala73/worldmonitor",
+    "date": "2026-12-12",
+    "area": "security",
+    "stars": 93254
+  },
+  {
+    "full_name": "Elfonie/TypePatchLLM",
+    "date": "2026-12-12",
+    "area": "security",
+    "stars": 35
+  },
+  {
+    "full_name": "valeria-org/architectura",
+    "date": "2026-12-12",
+    "area": "security",
+    "stars": 68
+  },
+  {
+    "full_name": "hurrell87/family-locator",
+    "date": "2026-12-12",
+    "area": "security",
+    "stars": 145
+  },
+  {
+    "full_name": "jart/cosmopolitan",
+    "date": "2026-12-12",
+    "area": "devtools",
+    "stars": 21669
+  },
+  {
+    "full_name": "portable-markdown/pmd-rs",
+    "date": "2026-12-12",
+    "area": "devtools",
+    "stars": 127
+  },
+  {
+    "full_name": "papapitufo/atlas",
+    "date": "2026-12-12",
+    "area": "devtools",
+    "stars": 641
+  },
+  {
+    "full_name": "michidk/sidebyside",
+    "date": "2026-12-12",
+    "area": "devtools",
+    "stars": 182
+  },
+  {
+    "full_name": "embeddedci-com/pcb-router",
+    "date": "2026-12-12",
+    "area": "devtools",
+    "stars": 67
+  },
+  {
+    "full_name": "AlexsJones/llmfit",
+    "date": "2026-12-13",
+    "area": "ai",
+    "stars": 40026
+  },
+  {
+    "full_name": "Generated-Computers/GCPU",
+    "date": "2026-12-13",
+    "area": "ai",
+    "stars": 125
+  },
+  {
+    "full_name": "shengshu-ai/Vidu-S3",
+    "date": "2026-12-13",
+    "area": "ai",
+    "stars": 1579
+  },
+  {
+    "full_name": "seeARMS/keystone",
+    "date": "2026-12-13",
+    "area": "ai",
+    "stars": 1484
+  },
+  {
+    "full_name": "safe-c-project/safe-c",
+    "date": "2026-12-13",
+    "area": "security",
+    "stars": 452
+  },
+  {
+    "full_name": "Azzurriii/egron",
+    "date": "2026-12-13",
+    "area": "security",
+    "stars": 227
+  },
+  {
+    "full_name": "Exploit-Garbage/Plumb",
+    "date": "2026-12-13",
+    "area": "security",
+    "stars": 168
+  },
+  {
+    "full_name": "Falknat/VoxAuth",
+    "date": "2026-12-13",
+    "area": "security",
+    "stars": 177
+  },
+  {
+    "full_name": "plainprince/pwb",
+    "date": "2026-12-13",
+    "area": "security",
+    "stars": 156
+  },
+  {
+    "full_name": "rokartur/rscode",
+    "date": "2026-12-13",
+    "area": "devtools",
+    "stars": 3087
+  },
+  {
+    "full_name": "marselnenaj/tachyon",
+    "date": "2026-12-13",
+    "area": "devtools",
+    "stars": 374
+  },
+  {
+    "full_name": "LewisOrton/tailremote",
+    "date": "2026-12-13",
+    "area": "devtools",
+    "stars": 785
+  },
+  {
+    "full_name": "DominikScholz/walzer",
+    "date": "2026-12-13",
+    "area": "devtools",
+    "stars": 772
+  },
+  {
+    "full_name": "heygen-com/hyperframes",
+    "date": "2026-12-14",
+    "area": "AI",
+    "stars": 102923
+  },
+  {
+    "full_name": "anomalyco/baku",
+    "date": "2026-12-14",
+    "area": "AI",
+    "stars": 550
+  },
+  {
+    "full_name": "gogoymh/ontology-anything",
+    "date": "2026-12-14",
+    "area": "AI",
+    "stars": 603
+  },
+  {
+    "full_name": "HyunSeob/droidpod",
+    "date": "2026-12-14",
+    "area": "AI",
+    "stars": 234
+  },
+  {
+    "full_name": "KeygraphHQ/shannon",
+    "date": "2026-12-14",
+    "area": "security",
+    "stars": 53818
+  },
+  {
+    "full_name": "Seren0721/Biaz",
+    "date": "2026-12-14",
+    "area": "security",
+    "stars": 225
+  },
+  {
+    "full_name": "N0b1e6/Ncode",
+    "date": "2026-12-14",
+    "area": "security",
+    "stars": 63
+  },
+  {
+    "full_name": "dkssudgo112/dynamic-immunity",
+    "date": "2026-12-14",
+    "area": "security",
+    "stars": 51
+  },
+  {
+    "full_name": "TheRohit/lookout",
+    "date": "2026-12-14",
+    "area": "security",
+    "stars": 111
+  },
+  {
+    "full_name": "stefanpenner/git-mq",
+    "date": "2026-12-14",
+    "area": "devtools",
+    "stars": 127
+  },
+  {
+    "full_name": "0xff-ai/ael",
+    "date": "2026-12-14",
+    "area": "devtools",
+    "stars": 323
+  },
+  {
+    "full_name": "pirateface/pirateface_cli",
+    "date": "2026-12-14",
+    "area": "devtools",
+    "stars": 146
+  },
+  {
+    "full_name": "kongweiguang/nndesk",
+    "date": "2026-12-14",
+    "area": "devtools",
+    "stars": 87
+  },
+  {
+    "full_name": "gradiated/grad",
+    "date": "2026-12-15",
+    "area": "ai",
+    "stars": 872
+  },
+  {
+    "full_name": "NousResearch/hermes-agent",
+    "date": "2026-12-15",
+    "area": "ai",
+    "stars": 272694,
+    "note": "old repo; Trending +676/+671 two nights"
+  },
+  {
+    "full_name": "SakanaAI/SakanaCode",
+    "date": "2026-12-15",
+    "area": "ai",
+    "stars": 92
+  },
+  {
+    "full_name": "inspatio/InSpatio-R2S2R",
+    "date": "2026-12-15",
+    "area": "ai",
+    "stars": 120
+  },
+  {
+    "full_name": "skillland-io/skill-validator",
+    "date": "2026-12-15",
+    "area": "ai",
+    "stars": 53
+  },
+  {
+    "full_name": "ds-kimi/keytremor",
+    "date": "2026-12-15",
+    "area": "security",
+    "stars": 380
+  },
+  {
+    "full_name": "ylove/git-bouncer",
+    "date": "2026-12-15",
+    "area": "security",
+    "stars": 28
+  },
+  {
+    "full_name": "xydac/pqsniff",
+    "date": "2026-12-15",
+    "area": "security",
+    "stars": 24
+  },
+  {
+    "full_name": "LIME1Star/Malhound",
+    "date": "2026-12-15",
+    "area": "security",
+    "stars": 29
+  },
+  {
+    "full_name": "longbridge/gpui-kit",
+    "date": "2026-12-15",
+    "area": "devtools",
+    "stars": 22910,
+    "note": "major release v1.0.0 (2024 repo)"
+  },
+  {
+    "full_name": "danieldaeschle/rusty-teams",
+    "date": "2026-12-15",
+    "area": "devtools",
+    "stars": 1517
+  },
+  {
+    "full_name": "JJordan0C/owlr-ai",
+    "date": "2026-12-15",
+    "area": "devtools",
+    "stars": 477
+  },
+  {
+    "full_name": "gnawbit/tabretake",
+    "date": "2026-12-15",
+    "area": "devtools",
+    "stars": 145
+  },
+  {
+    "full_name": "rafaelfranca/rails-formal",
+    "date": "2026-12-15",
+    "area": "devtools",
+    "stars": 81
+  },
+  {
+    "full_name": "commaai/openpilot",
+    "date": "2026-12-16",
+    "area": "ai",
+    "stars": 64746,
+    "note": "major release v1.0"
+  },
+  {
+    "full_name": "future-agi/omega",
+    "date": "2026-12-16",
+    "area": "ai",
+    "stars": 1154
+  },
+  {
+    "full_name": "mattpocock/skills",
+    "date": "2026-12-16",
+    "area": "ai",
+    "stars": 349117
+  },
+  {
+    "full_name": "lymvista/DeskDive",
+    "date": "2026-12-16",
+    "area": "ai",
+    "stars": 311
+  },
+  {
+    "full_name": "lostfnm/hotd0g",
+    "date": "2026-12-16",
+    "area": "security",
+    "stars": 1642
+  },
+  {
+    "full_name": "kzoacn/math",
+    "date": "2026-12-16",
+    "area": "security",
+    "stars": 77
+  },
+  {
+    "full_name": "sresarehumantoo/ARTEX-CC",
+    "date": "2026-12-16",
+    "area": "security",
+    "stars": 591
+  },
+  {
+    "full_name": "Zaneris/passenger",
+    "date": "2026-12-16",
+    "area": "devtools",
+    "stars": 1712
+  },
+  {
+    "full_name": "cleett/amda",
+    "date": "2026-12-16",
+    "area": "devtools",
+    "stars": 155
+  },
+  {
+    "full_name": "tenderlove/zruby",
+    "date": "2026-12-16",
+    "area": "devtools",
+    "stars": 338
+  },
+  {
+    "full_name": "rfgplk/fibmalloc",
+    "date": "2026-12-16",
+    "area": "devtools",
+    "stars": 148
+  }
 ]
