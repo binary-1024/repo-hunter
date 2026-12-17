@@ -1546,5 +1546,71 @@
     "date": "2026-12-16",
     "area": "devtools",
     "stars": 148
+  },
+  {
+    "full_name": "openai/plugins",
+    "date": "2026-12-17",
+    "area": "ai",
+    "stars": 10803
+  },
+  {
+    "full_name": "saadkamal/opensky",
+    "date": "2026-12-17",
+    "area": "ai",
+    "stars": 4253
+  },
+  {
+    "full_name": "DanielOu1208/stardive",
+    "date": "2026-12-17",
+    "area": "ai",
+    "stars": 204
+  },
+  {
+    "full_name": "kaicianflone/LoomNano",
+    "date": "2026-12-17",
+    "area": "ai",
+    "stars": 96
+  },
+  {
+    "full_name": "agusnicco/DirtyWrap",
+    "date": "2026-12-17",
+    "area": "security",
+    "stars": 128
+  },
+  {
+    "full_name": "pgbouncer/pgbouncer",
+    "date": "2026-12-17",
+    "area": "security",
+    "stars": 4482
+  },
+  {
+    "full_name": "huizhi-ai/AI-IAM",
+    "date": "2026-12-17",
+    "area": "security",
+    "stars": 431
+  },
+  {
+    "full_name": "sparkyniner/undertone",
+    "date": "2026-12-17",
+    "area": "security",
+    "stars": 38
+  },
+  {
+    "full_name": "LadybirdBrowser/ladybird",
+    "date": "2026-12-17",
+    "area": "devtools",
+    "stars": 72046
+  },
+  {
+    "full_name": "shanraisshan/claude-code-best-practice",
+    "date": "2026-12-17",
+    "area": "devtools",
+    "stars": 72038
+  },
+  {
+    "full_name": "DeadInternetStudios/unslop-godot",
+    "date": "2026-12-17",
+    "area": "devtools",
+    "stars": 388
   }
 ]
