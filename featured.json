@@ -1612,5 +1612,95 @@
     "date": "2026-12-17",
     "area": "devtools",
     "stars": 388
+  },
+  {
+    "full_name": "Leonxlnx/cinetic",
+    "date": "2026-12-18",
+    "area": "ai",
+    "stars": 3433
+  },
+  {
+    "full_name": "google-gemini/gemini-skills",
+    "date": "2026-12-18",
+    "area": "ai",
+    "stars": 6378
+  },
+  {
+    "full_name": "anomalyco/opencode",
+    "date": "2026-12-18",
+    "area": "ai",
+    "stars": 234108
+  },
+  {
+    "full_name": "web-casa/divemakeup",
+    "date": "2026-12-18",
+    "area": "ai",
+    "stars": 513
+  },
+  {
+    "full_name": "mirabase/mirabase",
+    "date": "2026-12-18",
+    "area": "ai",
+    "stars": 585
+  },
+  {
+    "full_name": "php/php-src",
+    "date": "2026-12-18",
+    "area": "security",
+    "stars": 41945
+  },
+  {
+    "full_name": "agentrail-co/software-factory",
+    "date": "2026-12-18",
+    "area": "security",
+    "stars": 104
+  },
+  {
+    "full_name": "sortforge/ttsort",
+    "date": "2026-12-18",
+    "area": "security",
+    "stars": 124
+  },
+  {
+    "full_name": "Aqr325/BaiZe",
+    "date": "2026-12-18",
+    "area": "security",
+    "stars": 45
+  },
+  {
+    "full_name": "SimplibotAI/mario-plugin",
+    "date": "2026-12-18",
+    "area": "security",
+    "stars": 29
+  },
+  {
+    "full_name": "Ray-lea/Argus",
+    "date": "2026-12-18",
+    "area": "devtools",
+    "stars": 25585
+  },
+  {
+    "full_name": "jonathanmuller/NoModem",
+    "date": "2026-12-18",
+    "area": "devtools",
+    "stars": 921
+  },
+  {
+    "full_name": "luke/open-iov-rs",
+    "date": "2026-12-18",
+    "area": "devtools",
+    "stars": 181
+  },
+  {
+    "full_name": "FedNazar/KittenRed",
+    "date": "2026-12-18",
+    "area": "devtools",
+    "stars": 33
+  },
+  {
+    "full_name": "rustyardorg/rustyard",
+    "date": "2026-12-18",
+    "area": "devtools",
+    "stars": 302
   }
 ]
