@@ -1702,5 +1702,95 @@
     "date": "2026-12-18",
     "area": "devtools",
     "stars": 302
+  },
+  {
+    "full_name": "V3sr/chonk.cpp",
+    "date": "2026-12-19",
+    "area": "ai",
+    "stars": 179
+  },
+  {
+    "full_name": "fastrepl/anarlog",
+    "date": "2026-12-19",
+    "area": "ai",
+    "stars": 10861
+  },
+  {
+    "full_name": "google/GNM",
+    "date": "2026-12-19",
+    "area": "ai",
+    "stars": 2435
+  },
+  {
+    "full_name": "AmaLS367/AmaFloat",
+    "date": "2026-12-19",
+    "area": "ai",
+    "stars": 46
+  },
+  {
+    "full_name": "AgentExams/OlympicBench",
+    "date": "2026-12-19",
+    "area": "ai",
+    "stars": 178
+  },
+  {
+    "full_name": "HACKER2025998/cvedeck",
+    "date": "2026-12-19",
+    "area": "security",
+    "stars": 504
+  },
+  {
+    "full_name": "Wyh-4/secretgator",
+    "date": "2026-12-19",
+    "area": "security",
+    "stars": 65
+  },
+  {
+    "full_name": "mikaozhao-dot/hardfence",
+    "date": "2026-12-19",
+    "area": "security",
+    "stars": 48
+  },
+  {
+    "full_name": "x86byte/HostFall",
+    "date": "2026-12-19",
+    "area": "security",
+    "stars": 49
+  },
+  {
+    "full_name": "DiabeloDev/BypassFuzzer-Burp",
+    "date": "2026-12-19",
+    "area": "security",
+    "stars": 51
+  },
+  {
+    "full_name": "anthropics/rattle",
+    "date": "2026-12-19",
+    "area": "devtools",
+    "stars": 16663
+  },
+  {
+    "full_name": "stubbi/qed",
+    "date": "2026-12-19",
+    "area": "devtools",
+    "stars": 695
+  },
+  {
+    "full_name": "adramelech/MyXterm",
+    "date": "2026-12-19",
+    "area": "devtools",
+    "stars": 315
+  },
+  {
+    "full_name": "chobitsX/githalo",
+    "date": "2026-12-19",
+    "area": "devtools",
+    "stars": 256
+  },
+  {
+    "full_name": "emberian/swarmholler",
+    "date": "2026-12-19",
+    "area": "devtools",
+    "stars": 264
   }
 ]
