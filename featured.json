@@ -1792,5 +1792,95 @@
     "date": "2026-12-19",
     "area": "devtools",
     "stars": 264
+  },
+  {
+    "full_name": "Bndrwe/bob",
+    "date": "2026-12-20",
+    "area": "ai",
+    "stars": 2040
+  },
+  {
+    "full_name": "TiElixir/blender-anything",
+    "date": "2026-12-20",
+    "area": "ai",
+    "stars": 1383
+  },
+  {
+    "full_name": "xzx34/PaperDraw",
+    "date": "2026-12-20",
+    "area": "ai",
+    "stars": 974
+  },
+  {
+    "full_name": "naklecha/caramel-2",
+    "date": "2026-12-20",
+    "area": "ai",
+    "stars": 801
+  },
+  {
+    "full_name": "ftooling/fcode",
+    "date": "2026-12-20",
+    "area": "ai",
+    "stars": 185
+  },
+  {
+    "full_name": "manifold-security/chicane",
+    "date": "2026-12-20",
+    "area": "security",
+    "stars": 149
+  },
+  {
+    "full_name": "theoephraim/sshush",
+    "date": "2026-12-20",
+    "area": "security",
+    "stars": 63
+  },
+  {
+    "full_name": "ur4ix/SolOS",
+    "date": "2026-12-20",
+    "area": "security",
+    "stars": 299
+  },
+  {
+    "full_name": "AabyssZG/NemesIIS-CVE-2026-142748",
+    "date": "2026-12-20",
+    "area": "security",
+    "stars": 335
+  },
+  {
+    "full_name": "HoneyWhiteCloud/DirtyWrap-Android",
+    "date": "2026-12-20",
+    "area": "security",
+    "stars": 171
+  },
+  {
+    "full_name": "the-shop/mitnc",
+    "date": "2026-12-20",
+    "area": "devtools",
+    "stars": 8336
+  },
+  {
+    "full_name": "cloudspannerecosystem/spannercg",
+    "date": "2026-12-20",
+    "area": "devtools",
+    "stars": 167
+  },
+  {
+    "full_name": "facebookincubator/origami-oss",
+    "date": "2026-12-20",
+    "area": "devtools",
+    "stars": 613
+  },
+  {
+    "full_name": "lean-cn-law/lean-cn-law",
+    "date": "2026-12-20",
+    "area": "devtools",
+    "stars": 298
+  },
+  {
+    "full_name": "izulin/thinmatmul",
+    "date": "2026-12-20",
+    "area": "devtools",
+    "stars": 475
   }
 ]
