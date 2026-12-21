@@ -1882,5 +1882,77 @@
     "date": "2026-12-20",
     "area": "devtools",
     "stars": 475
+  },
+  {
+    "full_name": "Sudhendra/pretrain-index",
+    "date": "2026-12-21",
+    "area": "ai",
+    "stars": 1490
+  },
+  {
+    "full_name": "apple-aiml-research/ml-flito",
+    "date": "2026-12-21",
+    "area": "ai",
+    "stars": 443
+  },
+  {
+    "full_name": "jd-opensource/AnyDive",
+    "date": "2026-12-21",
+    "area": "ai",
+    "stars": 693
+  },
+  {
+    "full_name": "voyager-so/physika",
+    "date": "2026-12-21",
+    "area": "ai",
+    "stars": 601
+  },
+  {
+    "full_name": "openhackai/OpenHack",
+    "date": "2026-12-21",
+    "area": "security",
+    "stars": 3644
+  },
+  {
+    "full_name": "NVIDIA/garak",
+    "date": "2026-12-21",
+    "area": "security",
+    "stars": 11317
+  },
+  {
+    "full_name": "offseq/nemesiis-check",
+    "date": "2026-12-21",
+    "area": "security",
+    "stars": 103
+  },
+  {
+    "full_name": "axoncs/IIS2heal",
+    "date": "2026-12-21",
+    "area": "security",
+    "stars": 75
+  },
+  {
+    "full_name": "ProbiusOfficial/CVE-2026-127507",
+    "date": "2026-12-21",
+    "area": "security",
+    "stars": 49
+  },
+  {
+    "full_name": "shellus/phonelink",
+    "date": "2026-12-21",
+    "area": "devtools",
+    "stars": 335
+  },
+  {
+    "full_name": "bizbox-asia/box-adb",
+    "date": "2026-12-21",
+    "area": "devtools",
+    "stars": 90
+  },
+  {
+    "full_name": "luxir-search/luxir",
+    "date": "2026-12-21",
+    "area": "devtools",
+    "stars": 391
   }
 ]
