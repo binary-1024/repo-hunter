@@ -1954,5 +1954,95 @@
     "date": "2026-12-21",
     "area": "devtools",
     "stars": 391
+  },
+  {
+    "full_name": "NVIDIA/NOCA",
+    "date": "2026-12-22",
+    "area": "ai",
+    "stars": 7486
+  },
+  {
+    "full_name": "qybaihe/skyphone",
+    "date": "2026-12-22",
+    "area": "ai",
+    "stars": 699
+  },
+  {
+    "full_name": "zhu-j-faceonlive/Chotu-TTS",
+    "date": "2026-12-22",
+    "area": "ai",
+    "stars": 259
+  },
+  {
+    "full_name": "day50-dev/unrefuse",
+    "date": "2026-12-22",
+    "area": "ai",
+    "stars": 43
+  },
+  {
+    "full_name": "MonliH/commontraces",
+    "date": "2026-12-22",
+    "area": "ai",
+    "stars": 16
+  },
+  {
+    "full_name": "whstudio123/ChipCell",
+    "date": "2026-12-22",
+    "area": "security",
+    "stars": 873
+  },
+  {
+    "full_name": "jidouqie/goldcage",
+    "date": "2026-12-22",
+    "area": "security",
+    "stars": 417
+  },
+  {
+    "full_name": "R3DRUN3/loop",
+    "date": "2026-12-22",
+    "area": "security",
+    "stars": 181
+  },
+  {
+    "full_name": "Toolbloxindex/ROUTEKEY",
+    "date": "2026-12-22",
+    "area": "security",
+    "stars": 73
+  },
+  {
+    "full_name": "nomukii/Mitmora",
+    "date": "2026-12-22",
+    "area": "security",
+    "stars": 66
+  },
+  {
+    "full_name": "ktiays/UiUi",
+    "date": "2026-12-22",
+    "area": "devtools",
+    "stars": 311
+  },
+  {
+    "full_name": "taehnkim/webxtract",
+    "date": "2026-12-22",
+    "area": "devtools",
+    "stars": 307
+  },
+  {
+    "full_name": "agentrail-co/agentrail",
+    "date": "2026-12-22",
+    "area": "devtools",
+    "stars": 268
+  },
+  {
+    "full_name": "vjeux/slean",
+    "date": "2026-12-22",
+    "area": "devtools",
+    "stars": 155
+  },
+  {
+    "full_name": "TriptoAfsin/plugged",
+    "date": "2026-12-22",
+    "area": "devtools",
+    "stars": 114
   }
 ]
