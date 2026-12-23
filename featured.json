@@ -2044,5 +2044,95 @@
     "date": "2026-12-22",
     "area": "devtools",
     "stars": 114
+  },
+  {
+    "full_name": "google-research/harness2",
+    "date": "2026-12-23",
+    "area": "ai",
+    "stars": 32835
+  },
+  {
+    "full_name": "PycKamil/skyfall",
+    "date": "2026-12-23",
+    "area": "ai",
+    "stars": 1008
+  },
+  {
+    "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+    "date": "2026-12-23",
+    "area": "ai",
+    "stars": 885
+  },
+  {
+    "full_name": "thom-heinrich/piratecontextprotocol",
+    "date": "2026-12-23",
+    "area": "ai",
+    "stars": 368
+  },
+  {
+    "full_name": "vharness/veriDSH",
+    "date": "2026-12-23",
+    "area": "ai",
+    "stars": 270
+  },
+  {
+    "full_name": "aels/redcat",
+    "date": "2026-12-23",
+    "area": "security",
+    "stars": 369
+  },
+  {
+    "full_name": "chen9965/skillblock",
+    "date": "2026-12-23",
+    "area": "security",
+    "stars": 254
+  },
+  {
+    "full_name": "kamalyes/ransom-guard",
+    "date": "2026-12-23",
+    "area": "security",
+    "stars": 177
+  },
+  {
+    "full_name": "Seren0721/FE",
+    "date": "2026-12-23",
+    "area": "security",
+    "stars": 95
+  },
+  {
+    "full_name": "jcpsimmons/refusal-dimmer",
+    "date": "2026-12-23",
+    "area": "security",
+    "stars": 64
+  },
+  {
+    "full_name": "kalil0321/reverse-api-engineer",
+    "date": "2026-12-23",
+    "area": "devtools",
+    "stars": 8310
+  },
+  {
+    "full_name": "anomalyco/blood",
+    "date": "2026-12-23",
+    "area": "devtools",
+    "stars": 5805
+  },
+  {
+    "full_name": "challmy/Sharkode",
+    "date": "2026-12-23",
+    "area": "devtools",
+    "stars": 519
+  },
+  {
+    "full_name": "sudo-kw/wasmshake",
+    "date": "2026-12-23",
+    "area": "devtools",
+    "stars": 293
+  },
+  {
+    "full_name": "taylorotwell/tables",
+    "date": "2026-12-23",
+    "area": "devtools",
+    "stars": 258
   }
 ]
