@@ -2134,5 +2134,95 @@
     "date": "2026-12-23",
     "area": "devtools",
     "stars": 258
+  },
+  {
+    "full_name": "erfanzar/inferrax",
+    "date": "2026-12-24",
+    "area": "ai",
+    "stars": 586
+  },
+  {
+    "full_name": "houlong-xiong/Harmonic-Reasoning",
+    "date": "2026-12-24",
+    "area": "ai",
+    "stars": 547
+  },
+  {
+    "full_name": "RNA4219/NemoSand",
+    "date": "2026-12-24",
+    "area": "ai",
+    "stars": 245
+  },
+  {
+    "full_name": "flufy3d/MemKernel",
+    "date": "2026-12-24",
+    "area": "ai",
+    "stars": 235
+  },
+  {
+    "full_name": "quanliew28/baremetal.llm",
+    "date": "2026-12-24",
+    "area": "ai",
+    "stars": 222
+  },
+  {
+    "full_name": "pydantic/monty",
+    "date": "2026-12-24",
+    "area": "security",
+    "stars": 9756
+  },
+  {
+    "full_name": "anthropics/sandbox-runtime",
+    "date": "2026-12-24",
+    "area": "security",
+    "stars": 8150
+  },
+  {
+    "full_name": "taisuii/cve-2026-114015-capture",
+    "date": "2026-12-24",
+    "area": "security",
+    "stars": 275
+  },
+  {
+    "full_name": "abdelrahmanwesamgad/agentaudit",
+    "date": "2026-12-24",
+    "area": "security",
+    "stars": 244
+  },
+  {
+    "full_name": "BLuef0x27/artex-detection-kit",
+    "date": "2026-12-24",
+    "area": "security",
+    "stars": 35
+  },
+  {
+    "full_name": "anomalyco/rune",
+    "date": "2026-12-24",
+    "area": "devtools",
+    "stars": 14367
+  },
+  {
+    "full_name": "Sujalx77/Rustyrar",
+    "date": "2026-12-24",
+    "area": "devtools",
+    "stars": 726
+  },
+  {
+    "full_name": "context-dot-dev/slopsans",
+    "date": "2026-12-24",
+    "area": "devtools",
+    "stars": 548
+  },
+  {
+    "full_name": "imetn/homelab-os",
+    "date": "2026-12-24",
+    "area": "devtools",
+    "stars": 412
+  },
+  {
+    "full_name": "ehmo/imsg",
+    "date": "2026-12-24",
+    "area": "devtools",
+    "stars": 365
   }
 ]
