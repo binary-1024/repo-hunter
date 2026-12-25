@@ -2224,5 +2224,95 @@
     "date": "2026-12-24",
     "area": "devtools",
     "stars": 365
+  },
+  {
+    "full_name": "yetone/alma",
+    "date": "2026-12-25",
+    "area": "ai",
+    "stars": 3802
+  },
+  {
+    "full_name": "google-gemini/demolab",
+    "date": "2026-12-25",
+    "area": "ai",
+    "stars": 9857
+  },
+  {
+    "full_name": "danielwh2/native-kit",
+    "date": "2026-12-25",
+    "area": "ai",
+    "stars": 339
+  },
+  {
+    "full_name": "ComposioHQ/botstack",
+    "date": "2026-12-25",
+    "area": "ai",
+    "stars": 279
+  },
+  {
+    "full_name": "aktor-lab/weight-xray",
+    "date": "2026-12-25",
+    "area": "ai",
+    "stars": 93
+  },
+  {
+    "full_name": "anclav-dev/anclav",
+    "date": "2026-12-25",
+    "area": "security",
+    "stars": 113
+  },
+  {
+    "full_name": "iCrazeiOS/BoringSSLCertFix",
+    "date": "2026-12-25",
+    "area": "security",
+    "stars": 68
+  },
+  {
+    "full_name": "Gamer92000/echo-dot-assist",
+    "date": "2026-12-25",
+    "area": "security",
+    "stars": 3548
+  },
+  {
+    "full_name": "EynaExp/reva",
+    "date": "2026-12-25",
+    "area": "security",
+    "stars": 43
+  },
+  {
+    "full_name": "bl4ckr0ss3/emu-mcp",
+    "date": "2026-12-25",
+    "area": "security",
+    "stars": 37
+  },
+  {
+    "full_name": "storytold/boxcraft",
+    "date": "2026-12-25",
+    "area": "devtools",
+    "stars": 473
+  },
+  {
+    "full_name": "cyriltovena/leech",
+    "date": "2026-12-25",
+    "area": "devtools",
+    "stars": 336
+  },
+  {
+    "full_name": "react/compiler",
+    "date": "2026-12-25",
+    "area": "devtools",
+    "stars": 282
+  },
+  {
+    "full_name": "boracomet/gocker",
+    "date": "2026-12-25",
+    "area": "devtools",
+    "stars": 195
+  },
+  {
+    "full_name": "ombrine/ombrine",
+    "date": "2026-12-25",
+    "area": "devtools",
+    "stars": 105
   }
 ]
