@@ -2314,5 +2314,95 @@
     "date": "2026-12-25",
     "area": "devtools",
     "stars": 105
+  },
+  {
+    "full_name": "context-dot-dev/blood-browser",
+    "date": "2026-12-26",
+    "area": "ai",
+    "stars": 1300
+  },
+  {
+    "full_name": "pingdotgg/t3os",
+    "date": "2026-12-26",
+    "area": "ai",
+    "stars": 1130
+  },
+  {
+    "full_name": "Symbolia-Assurance/hybrid-cls-v2",
+    "date": "2026-12-26",
+    "area": "ai",
+    "stars": 1007
+  },
+  {
+    "full_name": "future-agi/future-agi",
+    "date": "2026-12-26",
+    "area": "ai",
+    "stars": 6198
+  },
+  {
+    "full_name": "italianconcerto/roguelm",
+    "date": "2026-12-26",
+    "area": "ai",
+    "stars": 128
+  },
+  {
+    "full_name": "cicinauramaya/NemesIIS-Mitigation",
+    "date": "2026-12-26",
+    "area": "security",
+    "stars": 634
+  },
+  {
+    "full_name": "Revealer-team/Terminus",
+    "date": "2026-12-26",
+    "area": "security",
+    "stars": 578
+  },
+  {
+    "full_name": "vzdr/cantic-maze",
+    "date": "2026-12-26",
+    "area": "security",
+    "stars": 60
+  },
+  {
+    "full_name": "frankheat/gingersnap",
+    "date": "2026-12-26",
+    "area": "security",
+    "stars": 63
+  },
+  {
+    "full_name": "karjok/dexunprotector",
+    "date": "2026-12-26",
+    "area": "security",
+    "stars": 46
+  },
+  {
+    "full_name": "daedlock/hyperbox",
+    "date": "2026-12-26",
+    "area": "devtools",
+    "stars": 2293
+  },
+  {
+    "full_name": "anomalyco/bloodshot",
+    "date": "2026-12-26",
+    "area": "devtools",
+    "stars": 1781
+  },
+  {
+    "full_name": "Abomination81/magic-scraper",
+    "date": "2026-12-26",
+    "area": "devtools",
+    "stars": 578
+  },
+  {
+    "full_name": "current/matter",
+    "date": "2026-12-26",
+    "area": "devtools",
+    "stars": 333
+  },
+  {
+    "full_name": "rattle-foundation/rattle",
+    "date": "2026-12-26",
+    "area": "devtools",
+    "stars": 88
   }
 ]
