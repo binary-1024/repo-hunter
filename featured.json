@@ -2404,5 +2404,95 @@
     "date": "2026-12-26",
     "area": "devtools",
     "stars": 88
+  },
+  {
+    "full_name": "Panniantong/Agent-Reach",
+    "date": "2026-12-27",
+    "area": "ai",
+    "stars": 125951
+  },
+  {
+    "full_name": "Thysrael/Horizon",
+    "date": "2026-12-27",
+    "area": "ai",
+    "stars": 20447
+  },
+  {
+    "full_name": "0x0funky/agent-sprite-forge",
+    "date": "2026-12-27",
+    "area": "ai",
+    "stars": 8582
+  },
+  {
+    "full_name": "Aero-by-AI/live-weights",
+    "date": "2026-12-27",
+    "area": "ai",
+    "stars": 157
+  },
+  {
+    "full_name": "inclusionAI/Agent-Venus",
+    "date": "2026-12-27",
+    "area": "ai",
+    "stars": 91
+  },
+  {
+    "full_name": "Escape-Technologies/clewless",
+    "date": "2026-12-27",
+    "area": "security",
+    "stars": 38
+  },
+  {
+    "full_name": "b44x/mir4ge-nginx",
+    "date": "2026-12-27",
+    "area": "security",
+    "stars": 26
+  },
+  {
+    "full_name": "JoasASantos/Stop-Artex-Against",
+    "date": "2026-12-27",
+    "area": "security",
+    "stars": 60
+  },
+  {
+    "full_name": "skyhook-io/redact",
+    "date": "2026-12-27",
+    "area": "security",
+    "stars": 28
+  },
+  {
+    "full_name": "iCrazeiOS/MobileBackupFix",
+    "date": "2026-12-27",
+    "area": "security",
+    "stars": 36
+  },
+  {
+    "full_name": "rysana-os/ftlc",
+    "date": "2026-12-27",
+    "area": "devtools",
+    "stars": 1356
+  },
+  {
+    "full_name": "everettjf/PocketNT",
+    "date": "2026-12-27",
+    "area": "devtools",
+    "stars": 1034
+  },
+  {
+    "full_name": "fursonek/smooth",
+    "date": "2026-12-27",
+    "area": "devtools",
+    "stars": 7708
+  },
+  {
+    "full_name": "HeyPuter/everything",
+    "date": "2026-12-27",
+    "area": "devtools",
+    "stars": 13320
+  },
+  {
+    "full_name": "dyno-lang/dyno",
+    "date": "2026-12-27",
+    "area": "devtools",
+    "stars": 175
   }
 ]
