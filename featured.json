@@ -2494,5 +2494,95 @@
     "date": "2026-12-27",
     "area": "devtools",
     "stars": 175
+  },
+  {
+    "full_name": "thisnick/agent-wechat",
+    "date": "2026-12-28",
+    "area": "ai",
+    "stars": 3006
+  },
+  {
+    "full_name": "lusor-ai/lusor",
+    "date": "2026-12-28",
+    "area": "ai",
+    "stars": 2289
+  },
+  {
+    "full_name": "sherwinvishesh/bungee",
+    "date": "2026-12-28",
+    "area": "ai",
+    "stars": 546
+  },
+  {
+    "full_name": "AgentlyLabs/OpenFactory",
+    "date": "2026-12-28",
+    "area": "ai",
+    "stars": 827
+  },
+  {
+    "full_name": "oy-ai/konyok",
+    "date": "2026-12-28",
+    "area": "ai",
+    "stars": 571
+  },
+  {
+    "full_name": "devzeroo/PacketTriage",
+    "date": "2026-12-28",
+    "area": "security",
+    "stars": 785
+  },
+  {
+    "full_name": "canardu1/atlas-ice",
+    "date": "2026-12-28",
+    "area": "security",
+    "stars": 149
+  },
+  {
+    "full_name": "IronWade/skilllocks",
+    "date": "2026-12-28",
+    "area": "security",
+    "stars": 30
+  },
+  {
+    "full_name": "leverage-computer/lacuna",
+    "date": "2026-12-28",
+    "area": "security",
+    "stars": 33
+  },
+  {
+    "full_name": "yanstd888/bloodwall",
+    "date": "2026-12-28",
+    "area": "security",
+    "stars": 23
+  },
+  {
+    "full_name": "DoneitP1/DepBisect",
+    "date": "2026-12-28",
+    "area": "devtools",
+    "stars": 255
+  },
+  {
+    "full_name": "farrashaykar/AnywhereMCP",
+    "date": "2026-12-28",
+    "area": "devtools",
+    "stars": 107
+  },
+  {
+    "full_name": "Geevo/CushtyUI",
+    "date": "2026-12-28",
+    "area": "devtools",
+    "stars": 263
+  },
+  {
+    "full_name": "pandaJS404/ViewRS",
+    "date": "2026-12-28",
+    "area": "devtools",
+    "stars": 486
+  },
+  {
+    "full_name": "Venom-a/excalidraw-rs",
+    "date": "2026-12-28",
+    "area": "devtools",
+    "stars": 137
   }
 ]
