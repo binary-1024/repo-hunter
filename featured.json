@@ -2584,5 +2584,95 @@
     "date": "2026-12-28",
     "area": "devtools",
     "stars": 137
+  },
+  {
+    "full_name": "facebookresearch/stem-fission",
+    "date": "2026-12-29",
+    "area": "ai",
+    "stars": 354
+  },
+  {
+    "full_name": "alesha-pro/Tundra",
+    "date": "2026-12-29",
+    "area": "ai",
+    "stars": 350
+  },
+  {
+    "full_name": "OnlyTerp/TerpPilot",
+    "date": "2026-12-29",
+    "area": "ai",
+    "stars": 680
+  },
+  {
+    "full_name": "farrashaykar/not-just-x",
+    "date": "2026-12-29",
+    "area": "ai",
+    "stars": 642
+  },
+  {
+    "full_name": "hidsp/dot-agents",
+    "date": "2026-12-29",
+    "area": "ai",
+    "stars": 114
+  },
+  {
+    "full_name": "LayoutXML/Umber-Finch-check",
+    "date": "2026-12-29",
+    "area": "security",
+    "stars": 319
+  },
+  {
+    "full_name": "w1lliam1338/devmp",
+    "date": "2026-12-29",
+    "area": "security",
+    "stars": 100
+  },
+  {
+    "full_name": "Link2theWorld/kyuu",
+    "date": "2026-12-29",
+    "area": "security",
+    "stars": 35
+  },
+  {
+    "full_name": "dipanshwave/mThreads",
+    "date": "2026-12-29",
+    "area": "security",
+    "stars": 61
+  },
+  {
+    "full_name": "12123124/0prompt",
+    "date": "2026-12-29",
+    "area": "security",
+    "stars": 40
+  },
+  {
+    "full_name": "kklemon/gpucc",
+    "date": "2026-12-29",
+    "area": "devtools",
+    "stars": 288
+  },
+  {
+    "full_name": "zhinea/tinydroid",
+    "date": "2026-12-29",
+    "area": "devtools",
+    "stars": 1474
+  },
+  {
+    "full_name": "JacksonDam/32Silicon",
+    "date": "2026-12-29",
+    "area": "devtools",
+    "stars": 240
+  },
+  {
+    "full_name": "every-app/openhawk",
+    "date": "2026-12-29",
+    "area": "devtools",
+    "stars": 388
+  },
+  {
+    "full_name": "PfauLabs/korsai",
+    "date": "2026-12-29",
+    "area": "devtools",
+    "stars": 42
   }
 ]
