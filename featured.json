@@ -2674,5 +2674,95 @@
     "date": "2026-12-29",
     "area": "devtools",
     "stars": 42
+  },
+  {
+    "full_name": "simeronAI/marlin",
+    "date": "2026-12-30",
+    "area": "ai",
+    "stars": 348
+  },
+  {
+    "full_name": "kantiai/kanti-tts",
+    "date": "2026-12-30",
+    "area": "ai",
+    "stars": 306
+  },
+  {
+    "full_name": "SandAI-org/MAGI-2",
+    "date": "2026-12-30",
+    "area": "ai",
+    "stars": 748
+  },
+  {
+    "full_name": "inclusionAI/Ling-Harness",
+    "date": "2026-12-30",
+    "area": "ai",
+    "stars": 126
+  },
+  {
+    "full_name": "opendatalab/MinerU",
+    "date": "2026-12-30",
+    "area": "ai",
+    "stars": 89366
+  },
+  {
+    "full_name": "colombo-77/Trapman",
+    "date": "2026-12-30",
+    "area": "security",
+    "stars": 325
+  },
+  {
+    "full_name": "kkmookhey/outpace",
+    "date": "2026-12-30",
+    "area": "security",
+    "stars": 63
+  },
+  {
+    "full_name": "ul0gic/glibc-cve-2026-136270",
+    "date": "2026-12-30",
+    "area": "security",
+    "stars": 10
+  },
+  {
+    "full_name": "YAN-XBT/bloodtrail",
+    "date": "2026-12-30",
+    "area": "security",
+    "stars": 39
+  },
+  {
+    "full_name": "0xBreadguy/found",
+    "date": "2026-12-30",
+    "area": "security",
+    "stars": 133
+  },
+  {
+    "full_name": "s-kris/transfuse",
+    "date": "2026-12-30",
+    "area": "devtools",
+    "stars": 457
+  },
+  {
+    "full_name": "anomalyco/switchblade",
+    "date": "2026-12-30",
+    "area": "devtools",
+    "stars": 745
+  },
+  {
+    "full_name": "theblazehen/texfont",
+    "date": "2026-12-30",
+    "area": "devtools",
+    "stars": 98
+  },
+  {
+    "full_name": "NarYuki/Droidmony",
+    "date": "2026-12-30",
+    "area": "devtools",
+    "stars": 2326
+  },
+  {
+    "full_name": "0xkernveil/BloodDB",
+    "date": "2026-12-30",
+    "area": "devtools",
+    "stars": 157
   }
 ]
