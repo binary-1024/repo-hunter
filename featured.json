@@ -2764,5 +2764,95 @@
     "date": "2026-12-30",
     "area": "devtools",
     "stars": 157
+  },
+  {
+    "full_name": "Keven-Crick/hardwire",
+    "date": "2026-12-31",
+    "area": "ai",
+    "stars": 279
+  },
+  {
+    "full_name": "Zefan-Cai/LastKV",
+    "date": "2026-12-31",
+    "area": "ai",
+    "stars": 498
+  },
+  {
+    "full_name": "ai-forever/Kandinsky3D",
+    "date": "2026-12-31",
+    "area": "ai",
+    "stars": 339
+  },
+  {
+    "full_name": "shinyobjectz/raea",
+    "date": "2026-12-31",
+    "area": "ai",
+    "stars": 9080
+  },
+  {
+    "full_name": "firecrawl/firecrawl",
+    "date": "2026-12-31",
+    "area": "ai",
+    "stars": 226989
+  },
+  {
+    "full_name": "xqtrai/irtex",
+    "date": "2026-12-31",
+    "area": "security",
+    "stars": 42
+  },
+  {
+    "full_name": "rahuljoshua77/tameng",
+    "date": "2026-12-31",
+    "area": "security",
+    "stars": 30
+  },
+  {
+    "full_name": "digital-bombyx/smoky",
+    "date": "2026-12-31",
+    "area": "security",
+    "stars": 17
+  },
+  {
+    "full_name": "hashgraph-online/blood-scanner",
+    "date": "2026-12-31",
+    "area": "security",
+    "stars": 223
+  },
+  {
+    "full_name": "OwenLi725/sonleaf",
+    "date": "2026-12-31",
+    "area": "security",
+    "stars": 47
+  },
+  {
+    "full_name": "terminal-graphics/tgk",
+    "date": "2026-12-31",
+    "area": "devtools",
+    "stars": 254
+  },
+  {
+    "full_name": "pithings/unkernel",
+    "date": "2026-12-31",
+    "area": "devtools",
+    "stars": 8074
+  },
+  {
+    "full_name": "sunmodza/picgrep",
+    "date": "2026-12-31",
+    "area": "devtools",
+    "stars": 148
+  },
+  {
+    "full_name": "sequester0/kestrel",
+    "date": "2026-12-31",
+    "area": "devtools",
+    "stars": 220
+  },
+  {
+    "full_name": "theexperiencecompany/tla-py",
+    "date": "2026-12-31",
+    "area": "devtools",
+    "stars": 49
   }
 ]
