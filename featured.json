@@ -2854,5 +2854,95 @@
     "date": "2026-12-31",
     "area": "devtools",
     "stars": 49
+  },
+  {
+    "full_name": "Accio-org/SkyCUA",
+    "date": "2027-01-01",
+    "area": "ai",
+    "stars": 591
+  },
+  {
+    "full_name": "Aero-by-AI/demiurge",
+    "date": "2027-01-01",
+    "area": "ai",
+    "stars": 114
+  },
+  {
+    "full_name": "LeoBernazzoli/co-op",
+    "date": "2027-01-01",
+    "area": "ai",
+    "stars": 1014
+  },
+  {
+    "full_name": "EvoPhys-AI/PhyStory",
+    "date": "2027-01-01",
+    "area": "ai",
+    "stars": 164
+  },
+  {
+    "full_name": "kevinzhow/mili-tts",
+    "date": "2027-01-01",
+    "area": "ai",
+    "stars": 747
+  },
+  {
+    "full_name": "transpire-dev/pocket-signer",
+    "date": "2027-01-01",
+    "area": "security",
+    "stars": 43
+  },
+  {
+    "full_name": "Mikasa0427/suyingtrace",
+    "date": "2027-01-01",
+    "area": "security",
+    "stars": 81
+  },
+  {
+    "full_name": "Cyclade-ai/cyclade",
+    "date": "2027-01-01",
+    "area": "security",
+    "stars": 36
+  },
+  {
+    "full_name": "Nguyenybin2015/wardori",
+    "date": "2027-01-01",
+    "area": "security",
+    "stars": 23
+  },
+  {
+    "full_name": "0x90sh/pretend",
+    "date": "2027-01-01",
+    "area": "security",
+    "stars": 47
+  },
+  {
+    "full_name": "anomalyco/bleed",
+    "date": "2027-01-01",
+    "area": "devtools",
+    "stars": 1663
+  },
+  {
+    "full_name": "context-dot-dev/tablextract",
+    "date": "2027-01-01",
+    "area": "devtools",
+    "stars": 234
+  },
+  {
+    "full_name": "exoharness/firecracker-macos",
+    "date": "2027-01-01",
+    "area": "devtools",
+    "stars": 126
+  },
+  {
+    "full_name": "alecharmon/smear",
+    "date": "2027-01-01",
+    "area": "devtools",
+    "stars": 418
+  },
+  {
+    "full_name": "Fanglei-Liu/Sash",
+    "date": "2027-01-01",
+    "area": "devtools",
+    "stars": 434
   }
 ]

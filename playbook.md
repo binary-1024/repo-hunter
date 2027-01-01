@@ -20,51 +20,54 @@
 ## Sources
 | source | tier | last useful | notes |
 |---|---|---|---|
-| github.com/trending (daily, weekly) | core | 2026-12-31 | 12-31: raea +1489, firecrawl +1192 (old); daily 11 rows, weekly 14. Fetch with curl to disk (httpFetch truncates); parse <article class="Box-row"> (h2 href, p.col-9, programmingLanguage, 'N stars today'); short lists are normal |
-| GitHub search created:>7d sorted by stars, per topic + broad sweep | core | 2026-12-31 | 12-31: 11 picks; 37 unauth queries paced 6.6s, all final 200 (1 transient 403 recovered). mcp, cli, broad-4d productive. Bulk search via unauth API; connector search rate-limits in parallel. READMEs via raw.githubusercontent.com; final star check via connector getRepository |
-| Hacker News front page / Show HN | core | 2026-12-31 | 12-31: tgk 199p, unkernel 275p (both found by grepping product sites), picgrep shared. Use Algolia front_page + show_hn (points filter; search_by_date can return low-point noise) + recent stories points>60 |
-| GitHub search topics malware-analysis / ai-security / supply-chain-security / llm-security (created:>30d) | core | 2026-12-31 | 12-31: supply-chain-security shared blood-scanner, ai-security shared irtex; malware-analysis and llm-security 0 picks |
-| GitHub search topic:incident-response (trial 12-30) | core (promoted 12-31) | 2026-12-31 | 12-31: irtex, tameng, smoky, all real defensive tools; 12-30: shared outpace |
-| GitHub search topic:privacy | watch | 2026-12-31 | 12-31: sonleaf; 12-30: bloodtrail, found; some noise, keep |
-| GitHub search topic:self-hosted (trial 12-13, watch 12-14) | watch | 2026-12-30 | 12-31: 0 picks; top results flooded by 12-22 Rust NOASSERTION impersonation batch; 12-30: shared found |
-| GitHub search topic:static-analysis (trial 12-14) | watch | 2026-12-31 | 12-31: shared blood-scanner; 12-29: korsai |
-| GitHub search topic:robotics / embodied-ai (trial 12-15) | trial | 2026-12-27 | 12-27: robotics -> dyno; 12-30, 12-31: 0; drop if no picks by 2027-01-03 |
-| GitHub search topic:computer-use (trial 12-16) | trial | 2026-12-28 | 12-28: bungee (shared ai-agent); 12-30, 12-31: 0, mostly Skydive clones |
-| GitHub search topic:formal-verification (trial 12-18) | watch (promoted 12-31) | 2026-12-31 | 12-31: tla-py, own pick; many law-in-Lean repos, ignore those |
-| GitHub search topic:gpui (trial 12-19) | watch (promoted 12-31) | 2026-12-31 | 12-31: kestrel (promoted from candidate); 12-28: ViewRS |
-| GitHub search topic:security-tools / vulnerability (trial 12-19) | trial | 2026-12-29 | 12-29: mThreads; 12-30, 12-31: 0 |
-| GitHub search CVE-2026 stars:>20 created:>10d + topic:deception / honeypot / edr (trial 12-20) | watch (promoted 12-30) | 2026-12-30 | 12-31: 0 picks; CVE results still mostly offensive/bypass PoCs. Prefer keyword searches on the day's headline vulnerability; 12-30: deception/honeypot shared Trapman |
-| GitHub search topic:developer-tools (trial 12-29) | trial | 2026-12-31 | 12-31: shared picgrep; 12-29, 12-30: 0 own picks |
-| GitHub search topic:log-analysis / threat-hunting (trial 12-30/12-31) | trial | 2026-12-31 | shared irtex (log-analysis, threat-hunting) and smoky (threat-hunting) on 12-31 |
-| GitHub search topics image-to-3d / database / sbom / text-to-speech (trials) | trial | never | text-to-speech: 0 picks on 12-31; one-off git and inference trials also 0, not retained; image-to-3d, database, sbom added 12-31 |
-| Dropped sources (history) | - | - | 12-31: agent-security, terminal, local-llm (rewritten); 12-30: homelab, penetration-testing, android, gpu, observability/forensics one-offs; 12-20: webassembly; 12-16: memory-safety; 12-15: ghidra, privacy-tools/encryption; 12-14: binary-analysis/decompiler/testing/pbt, llm-inference, developer-tools (early); 12-13: X searches (P1), sandbox, virtualization; 12-12: prompt-injection, agent-memory, forensics, reverse-engineering, topic:inference; 12-11: firmware, local-first, code-migration, detection; 12-10: cybersecurity/ebpf/secrets; 12-08: agent-skills, red-team, rag; github.com/trending/<language> |
+| github.com/trending (daily, weekly) | core | 2026-12-31 | 01-01: 0 picks; daily 15 rows, weekly 14, mostly repeats or old repos below bar. Fetch with curl to disk (httpFetch truncates); parse <article class="Box-row"> (h2 href, p.col-9, programmingLanguage, 'N stars today'); short lists are normal |
+| GitHub search created:>7d sorted by stars, per topic + broad sweep | core | 2027-01-01 | 01-01: 14 picks; 39 unauth queries paced 6.6s, all final 200 (2 transient 403 recovered). broad, broad-4d, coding-agents productive. Bulk search via unauth API; connector search rate-limits in parallel. READMEs via raw.githubusercontent.com; final star check via connector getRepository |
+| Hacker News front page / Show HN | core | 2027-01-01 | 01-01: pocket-signer 164p (found by grepping a blog post); many other HN links were old or very low-star repos. Use Algolia front_page + show_hn (points filter; search_by_date can return low-point noise) + recent stories points>60 |
+| GitHub search topics malware-analysis / ai-security / supply-chain-security / llm-security (created:>30d) | core | 2027-01-01 | 01-01: malware-analysis pretend, ai-security cyclade; supply-chain-security and llm-security 0 picks; llm-security still full of jailbreak repos |
+| GitHub search topic:incident-response (trial 12-30) | core (promoted 12-31) | 2027-01-01 | 01-01: suyingtrace; 12-31: irtex, tameng, smoky, all real defensive tools |
+| GitHub search topic:privacy | watch | 2026-12-31 | 01-01: 0 picks; 12-31: sonleaf; some noise, keep |
+| GitHub search topic:self-hosted (trial 12-13, watch 12-14) | watch | 2026-12-30 | 12-31, 01-01: 0 picks; 12-30: shared found |
+| GitHub search topic:static-analysis (trial 12-14) | watch | 2026-12-31 | 01-01: 0 picks; 12-31: shared blood-scanner; 12-29: korsai |
+| GitHub search topic:robotics / embodied-ai (trial 12-15) | watch (promoted 2027-01-01) | 2027-01-01 | 01-01: embodied-ai -> PhyStory; 12-27: robotics -> dyno; robotics alone 0 on 12-30, 12-31, 01-01 |
+| GitHub search topic:world-models (trial 2027-01-01) | trial | 2027-01-01 | 01-01: shared PhyStory; replaced computer-use, which remained dominated by Skydive alternatives (0 picks 12-30, 12-31, 01-01) |
+| GitHub search topic:firecracker (trial 2027-01-01) | trial | never | 01-01: 0 picks; surfaced agent sandbox candidates (hybridbox, hostside) |
+| GitHub search topic:formal-verification (trial 12-18) | watch (promoted 12-31) | 2026-12-31 | 01-01: 0 picks; 12-31: tla-py; many Rattle ecosystem repos |
+| GitHub search topic:gpui (trial 12-19) | watch (promoted 12-31) | 2026-12-31 | 01-01: 0 picks; 12-31: kestrel; 12-28: ViewRS |
+| GitHub search topic:security-tools / vulnerability (trial 12-19) | trial | 2027-01-01 | 01-01: security-tools shared suyingtrace; 12-29: mThreads; review by 2027-01-16 if no own picks |
+| GitHub search CVE-2026 / CVE-2027 stars:>20 created:>10d + topic:deception / honeypot / edr (trial 12-20) | watch (promoted 12-30) | 2026-12-30 | 01-01: 0 picks; CVE-2027 trial returned no results; CVE results still mostly offensive/bypass PoCs; prefer keyword searches on the day's headline vulnerability; deception surfaced ArtexFight candidate |
+| GitHub search topic:developer-tools (trial 12-29) | trial | 2026-12-31 | 01-01: 0 picks, top results flooded by 12-27 Rust NOASSERTION developer-tool impersonation batch; added forks:>1; 12-31: shared picgrep |
+| GitHub search topic:log-analysis / threat-hunting (trial 12-30/12-31) | trial | 2027-01-01 | 01-01: log-analysis shared Sash, threat-hunting 0; 12-31: shared irtex and smoky |
+| GitHub search topics image-to-3d / database / text-to-speech (trials) | trial | never | 01-01: 0 picks; database mostly 12-27 impersonation batch; image-to-3d surfaced mundus-dev candidate |
+| GitHub search topic:sbom (trial 12-31) | watch (promoted 2027-01-01) | 2027-01-01 | 01-01: wardori, first night of trial |
+| Dropped sources (history) | - | - | 2027-01-01: computer-use (rewritten as world-models), one-off telemetry keyword; 12-31: agent-security, terminal, local-llm (rewritten); 12-30: homelab, penetration-testing, android, gpu, observability/forensics one-offs; 12-20: webassembly; 12-16: memory-safety; 12-15: ghidra, privacy-tools/encryption; 12-14: binary-analysis/decompiler/testing/pbt, llm-inference, developer-tools (early); 12-13: X searches (P1), sandbox, virtualization; 12-12: prompt-injection, agent-memory, forensics, reverse-engineering, topic:inference; 12-11: firmware, local-first, code-migration, detection; 12-10: cybersecurity/ebpf/secrets; 12-08: agent-skills, red-team, rag; github.com/trending/<language> |
 
 ## Queries
 | query | last yield |
 |---|---|
-| created:>(now-7d) stars:>300 -language:HTML (broad, sort stars, per_page 40; core) | 2026-12-31: 0 picks; 12-30: 3 |
-| created:>(now-4d) stars:>150 -language:HTML -language:Rust (broad-4d) | 2026-12-31: 2 (LastKV, Kandinsky3D); 12-30: 6 |
-| topic:incident-response created:>(now-30d) stars:>10 -language:HTML (core) | 2026-12-31: 3 (irtex, tameng, smoky); 12-30: 1 shared |
-| topic:privacy created:>(now-10d) stars:>15 -language:HTML -language:Rust | 2026-12-31: 1 (sonleaf); 12-30: 2 |
-| topic:text-to-speech created:>(now-14d) stars:>20 -language:HTML (rewritten 12-30 from topic:homelab) | 2026-12-31: 0; previous night featured kanti-tts; many other TTS candidates |
-| topic:llm / mcp / cli created:>(now-9d) stars:>50 | 2026-12-31: mcp 2 (hardwire, picgrep shared), cli 1 shared (picgrep), llm 0; llm contains many jailbreak and lure repos |
-| topic:ai-agent created:>(now-7d) stars:>40 -language:HTML | 2026-12-31: 1 shared (hardwire); 12-30: 0; 12-28: 1 |
-| topic:coding-agents created:>(now-21d) stars:>25 -language:HTML (broadened 12-31) | 2026-12-31: 0; 12-30: 0; 12-28: OpenFactory; previously created:>14d stars:>40 |
-| topic:malware-analysis / ai-security / supply-chain-security / llm-security created:>(now-30d) stars:>25/30/25/20 | 2026-12-31: supply-chain-security 1 shared (blood-scanner), ai-security 1 shared (irtex), others 0 |
-| topic:self-hosted created:>(now-7d) stars:>80 -language:HTML (watch 12-14; shortened 12-31) | 2026-12-31: 0; 12-30: 1 shared; previous 14d window returned 12-22 impersonation batch |
-| topic:static-analysis created:>(now-30d) stars:>30 (watch) | 2026-12-31: 1 shared (blood-scanner); 12-30: 0; 12-29: korsai |
-| topic:log-analysis created:>(now-30d) stars:>10 -language:HTML (rewritten 12-30 from topic:gpu) | 2026-12-31: 1 shared (irtex) |
-| topic:threat-hunting created:>(now-30d) stars:>10 -language:HTML (trial 12-31) | 2026-12-31: 2 shared (irtex, smoky) |
-| topic:robotics / topic:embodied-ai created:>(now-14d) stars:>40 | 2026-12-31: 0; 12-30: 0; 12-27: robotics 1 (dyno) |
-| topic:computer-use created:>(now-14d) stars:>100 -language:HTML -skydive (rewritten 12-31) | 2026-12-31: 0; 12-30: 0; 12-28: 1 shared (bungee); rewritten to reduce Skydive clones |
-| topic:formal-verification created:>(now-30d) stars:>20 -language:HTML -language:Lean (watch) | 2026-12-31: 1 (tla-py); 12-30: 1 shared; excluded Lean 12-31 to cut law-formalization noise |
-| topic:gpui created:>(now-30d) stars:>30 -language:HTML (watch) | 2026-12-31: 1 (kestrel); 12-30: 0; 12-28: ViewRS |
-| topic:security-tools / topic:vulnerability created:>(now-30d) stars:>30 -language:HTML (trial 12-19) | 2026-12-31: 0; 12-30: 0; 12-29: mThreads |
-| CVE-2026 created:>(now-10d) stars:>20; topic:deception / honeypot / edr created:>(now-30d) stars:>15 | 2026-12-31: 0; 12-30: deception/honeypot shared Trapman |
-| topic:developer-tools created:>(now-7d) stars:>50 -language:HTML | 2026-12-31: 1 shared (picgrep); 12-29, 12-30: 0 own picks |
-| topic:image-to-3d / topic:database / topic:sbom created:>(now-14d) stars:>20 -language:HTML (rewritten 12-31 from local-llm / terminal / agent-security) | new trials |
-| language:Rust created:>(now-3d) stars:>80; language:Go created:>(now-7d) stars:>60 (trials) | 2026-12-31: Rust 1 shared (picgrep), Go 0; 12-30: 0 own picks; previously useful 12-24/12-25 |
-| DROPPED (history) | 12-31: agent-security, terminal, local-llm (rewritten), one-off git and inference; 12-30: topic:security (lure flood), homelab, penetration-testing, android, gpu, observability, digital-forensics; 12-20: webassembly; 12-15: ghidra, privacy-tools/encryption; 12-14: pentest in:name, agent/devtools, binary-analysis/decompiler, testing/pbt; 12-13 and earlier: sandbox, virtualization, ai-agents/claude-code, reverse-engineering, prompt-injection, agent-memory, forensics, firmware, rag, red-team, agent-skills, productivity, osint, cryptography |
+| created:>(now-7d) stars:>300 -language:HTML (broad, sort stars, per_page 40; core) | 2027-01-01: 3 (SkyCUA, mili-tts, bleed); 12-31: 0 |
+| created:>(now-4d) stars:>150 -language:HTML -language:Rust (broad-4d) | 2027-01-01: 3 (SkyCUA shared, bleed shared, smear); 12-31: 2 |
+| topic:incident-response created:>(now-30d) stars:>10 -language:HTML (core) | 2027-01-01: 1 (suyingtrace); 12-31: 3 |
+| topic:privacy created:>(now-10d) stars:>15 -language:HTML -language:Rust | 2027-01-01: 0; 12-31: 1 (sonleaf); 12-30: 2 |
+| topic:text-to-speech created:>(now-14d) stars:>20 -language:HTML (rewritten 12-30 from topic:homelab) | 2027-01-01: 0; 12-31: 0; mili-tts found via broad sweep instead |
+| topic:llm / mcp / cli created:>(now-9d) stars:>50 | 2027-01-01: llm 1 (demiurge), mcp 1 shared (bleed), cli 1 (tablextract); llm still contains jailbreak and lure repos |
+| topic:ai-agent created:>(now-7d) stars:>40 -language:HTML | 2027-01-01: 0; 12-31: 1 shared (hardwire); 12-30: 0 |
+| topic:coding-agents created:>(now-21d) stars:>25 -language:HTML (broadened 12-31) | 2027-01-01: 2 (co-op, Sash), after broadening on 12-31; 12-31: 0 |
+| topic:malware-analysis / ai-security / supply-chain-security / llm-security created:>(now-30d) stars:>25/30/25/20 | 2027-01-01: malware-analysis 1 (pretend), ai-security 1 (cyclade), others 0 |
+| topic:self-hosted created:>(now-7d) stars:>80 -language:HTML (watch 12-14; shortened 12-31) | 2027-01-01: 0; 12-31: 0; 12-30: 1 shared; shorten/rewrite if empty again on 01-02 |
+| topic:static-analysis created:>(now-30d) stars:>30 (watch) | 2027-01-01: 0; 12-31: 1 shared (blood-scanner); 12-29: korsai |
+| topic:log-analysis created:>(now-30d) stars:>10 -language:HTML (rewritten 12-30 from topic:gpu) | 2027-01-01: 1 shared (Sash); 12-31: 1 shared (irtex) |
+| topic:threat-hunting created:>(now-30d) stars:>10 -language:HTML (trial 12-31) | 2027-01-01: 0; 12-31: 2 shared (irtex, smoky) |
+| topic:robotics / topic:embodied-ai created:>(now-14d) stars:>40 | 2027-01-01: embodied-ai 1 (PhyStory), robotics 0; 12-31: 0; 12-30: 0 |
+| topic:world-models created:>(now-14d) stars:>25 -language:HTML (rewritten 2027-01-01 from topic:computer-use) | 2027-01-01: 1 shared (PhyStory); computer-use 0 on 12-30, 12-31, 01-01, still mostly Skydive alternatives |
+| topic:formal-verification created:>(now-30d) stars:>20 -language:HTML -language:Lean (watch) | 2027-01-01: 0; 12-31: 1 (tla-py); 12-30: 1 shared |
+| topic:gpui created:>(now-30d) stars:>30 -language:HTML (watch) | 2027-01-01: 0; 12-31: 1 (kestrel); 12-30: 0; 12-28: ViewRS |
+| topic:security-tools / topic:vulnerability created:>(now-30d) stars:>30 -language:HTML (trial 12-19) | 2027-01-01: security-tools 1 shared (suyingtrace), vulnerability 0; 12-31: 0; 12-30: 0 |
+| CVE-2026 created:>(now-10d) stars:>20; CVE-2027 created:>(now-10d) stars:>20 (trial 2027-01-01); topic:deception / honeypot / edr created:>(now-30d) stars:>15 | 2027-01-01: 0 (CVE-2027 returned nothing); 12-31: 0; 12-30: deception/honeypot shared Trapman |
+| topic:developer-tools created:>(now-7d) stars:>50 forks:>1 -language:HTML (forks filter added 2027-01-01) | 2027-01-01: 0, flooded by 12-27 0-fork impersonation batch; 12-31: 1 shared (picgrep) |
+| topic:image-to-3d / topic:database / topic:sbom created:>(now-14d) stars:>20 -language:HTML (rewritten 12-31 from local-llm / terminal / agent-security) | 2027-01-01: sbom 1 (wardori), image-to-3d 0, database 0 (mostly 12-27 impersonation batch) |
+| language:Rust created:>(now-3d) stars:>80; language:Go created:>(now-7d) stars:>60 (trials) | 2027-01-01: Rust 1 (firecracker-macos), Go 0; 12-31: Rust 1 shared, Go 0 |
+| topic:firecracker created:>(now-30d) stars:>10 -language:HTML (trial 2027-01-01) | 2027-01-01: 0 picks; sandbox candidates only |
+| DROPPED (history) | 2027-01-01: computer-use (rewritten), one-off telemetry keyword; 12-31: agent-security, terminal, local-llm (rewritten), one-off git and inference; 12-30: topic:security (lure flood), homelab, penetration-testing, android, gpu, observability, digital-forensics; 12-20: webassembly; 12-15: ghidra, privacy-tools/encryption; 12-14: pentest in:name, agent/devtools, binary-analysis/decompiler, testing/pbt; 12-13 and earlier: sandbox, virtualization, ai-agents/claude-code, reverse-engineering, prompt-injection, agent-memory, forensics, firmware, rag, red-team, agent-skills, productivity, osint, cryptography |
 
 ## Selection rules
 - New or fast-rising, real working code, clear use case; skip awesome-lists and stubs unless exceptional.
@@ -75,6 +78,7 @@
 - 2026-12-30: topic:security was dominated by Rust/NOASSERTION repos created 12-27 with ~100–121 stars and 0 forks, impersonating commercial security products (McAfee, Kaspersky, Norton, Bitwarden, VPNs). Skip on sight.
 - Binary-only 'mitigation tool' repos (2026-12-21): cicinauramaya/NemesIIS-Mitigation had a README describing scripts but only two .msi installers. Check the tree before featuring any security 'tool'; never recommend running such binaries.
 - 2026-12-31: another batch created 12-22: Rust/NOASSERTION repos with 0–1 forks and ~566–593 stars impersonating well-known open-source projects (Unsloth, PrivateGPT, pgvector, LocalAI, etc.) and Windows audio plugins; seen mainly in text-to-speech and self-hosted. Skip on sight.
+- 2027-01-01: another batch created 12-27: Rust/NOASSERTION repos with 0 forks and ~195–227 stars impersonating Windows/Mac developer tools (MySQL Workbench, DBeaver, FileZilla, Eclipse, Navicat, DataGrip); flooded topic:developer-tools and topic:database. Also seen: clusters from a single account (elsyegvirre, hilligy262, kelterkum, monteiro531, martinezehw992) of generic 'zero-dependency' or 'ultra-fast' utilities with 0 forks and ~100–280 stars within 1–3 days; GTA 6 / game-port download repos. Skip on sight.
 - Repos created >1 year ago qualify only with a verified Trending/daily delta (e.g. +700/day), or with a major release published within ~48h that is itself the news (e.g. minisign 2.0.0, labeled 重大版本).
 
 ## Lessons
@@ -116,6 +120,8 @@
 
 - Recurring weak security picks: don't fill security slots with evidence dumps or protocol-only specs (12-31: claude-sift-beacon-evidence, concord) when a working defensive tool is available; if no license or no real code, hold as candidate.
 
+- Checking trees (2027-01-01): GitHub repo pages now put the root file list in `payload.codeViewRepoRoute.tree.items`; shallow `--filter=blob:none --no-checkout` clones list the full tree without API quota. Raw README requests can fail transiently (co-op): retry before treating a repo as having no README.
+
 ## Recipe proposals
 | id | date | proposed change | evidence | status |
 |---|---|---|---|---|
@@ -143,3 +149,6 @@
 
 - 2026-12-30: published to repo-hunter @ 91460b4
 - 2026-12-31: scheduled run, 15 new repos (5 AI / 5 security / 5 devtools); primary sources: Trending 2 (raea, firecrawl), HN 2 own (tgk, unkernel) + shared picgrep, GitHub search 11; 4 candidates promoted overall (raea, irtex, smoky, kestrel); 37 unauth queries paced 6.6s, all final 200 after 1 retry on 403; verified via connector getRepository + trees; skipped 12-22 Rust NOASSERTION impersonation batch and exploit-focused PoCs; incident-response -> core, gpui and formal-verification -> watch; rewrote agent-security/terminal/local-llm; trend: agents in hardware and creative production + self-hosted defensive security + Claude Desktop privacy.
+
+- 2026-12-31: published to repo-hunter @ 689978c
+- 2027-01-01: scheduled run, 15 new repos (5 AI / 5 security / 5 devtools); primary sources: Trending 0, HN 1 own (pocket-signer), GitHub search 14; 4 candidates promoted overall (mili-tts, suyingtrace, bleed, tablextract); 39 unauth queries paced 6.6s, all final 200 after 2 retries on 403; verified via connector getRepository + shallow-clone trees; skipped 12-27 Rust NOASSERTION developer-tool impersonation batch, generic 0-fork utility clusters and exploit-focused PoCs; robotics/embodied-ai and sbom -> watch, computer-use rewritten as world-models, forks filter added to developer-tools; trend: real-time and interpretable agents + local defensive security and desktop AI privacy + Blood ecosystem and platform-specific dev tools.
