@@ -2944,5 +2944,95 @@
     "date": "2027-01-01",
     "area": "devtools",
     "stars": 434
+  },
+  {
+    "full_name": "NVIDIA/SkillEvaluator",
+    "date": "2027-01-02",
+    "area": "ai",
+    "stars": 6246
+  },
+  {
+    "full_name": "microsoft/TRELLIS.3",
+    "date": "2027-01-02",
+    "area": "ai",
+    "stars": 1190
+  },
+  {
+    "full_name": "storytold/craft-anything",
+    "date": "2027-01-02",
+    "area": "ai",
+    "stars": 58976
+  },
+  {
+    "full_name": "fournarin/claymation",
+    "date": "2027-01-02",
+    "area": "ai",
+    "stars": 2395
+  },
+  {
+    "full_name": "dimentary/dino-mp4",
+    "date": "2027-01-02",
+    "area": "ai",
+    "stars": 153
+  },
+  {
+    "full_name": "safenow-ai/flytrap",
+    "date": "2027-01-02",
+    "area": "security",
+    "stars": 16
+  },
+  {
+    "full_name": "JerryLinLinLin/sandvisor",
+    "date": "2027-01-02",
+    "area": "security",
+    "stars": 209
+  },
+  {
+    "full_name": "valystrum/Valystrum-NemesIIS-Hunt",
+    "date": "2027-01-02",
+    "area": "security",
+    "stars": 32
+  },
+  {
+    "full_name": "soxoj/maigret",
+    "date": "2027-01-02",
+    "area": "security",
+    "stars": 44166
+  },
+  {
+    "full_name": "AI2ROOT/ai2root-mcp",
+    "date": "2027-01-02",
+    "area": "security",
+    "stars": 63
+  },
+  {
+    "full_name": "t8y2/motty",
+    "date": "2027-01-02",
+    "area": "devtools",
+    "stars": 7278
+  },
+  {
+    "full_name": "ilyasakin/bloodpdf",
+    "date": "2027-01-02",
+    "area": "devtools",
+    "stars": 299
+  },
+  {
+    "full_name": "andreaskruszakin/Bonker",
+    "date": "2027-01-02",
+    "area": "devtools",
+    "stars": 111
+  },
+  {
+    "full_name": "iagoesteevezz/toysRust",
+    "date": "2027-01-02",
+    "area": "devtools",
+    "stars": 1657
+  },
+  {
+    "full_name": "ianchitdas/Cadence",
+    "date": "2027-01-02",
+    "area": "devtools",
+    "stars": 93
   }
 ]
